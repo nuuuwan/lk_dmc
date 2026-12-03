@@ -79102,5 +79102,53 @@
     "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Weather_Report_at_1400hrs_on_2026__1796293513.pdf",
     "time_str": "14:00",
     "ut": 1796286600.0
+  },
+  {
+    "doc_type": "lk_dmc_weather_forecasts",
+    "doc_id": "2026-12-03-14-00-weather-forecast--eb2ff5a1",
+    "num": "14-00-weather-forecast-tamil-language",
+    "date_str": "2026-12-03",
+    "description": "Weather Forecast (Tamil Language)",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Weather_Report_at_1400hrs_on_2026__1796294874.pdf",
+    "time_str": "14:00",
+    "ut": 1796286600.0
+  },
+  {
+    "doc_type": "lk_dmc_weather_forecasts",
+    "doc_id": "2026-12-03-17-30-advisory-for-the--6b02ba07",
+    "num": "17-30-advisory-for-the-low-pressure-area-in-the-southwest-bay-of-bengal",
+    "date_str": "2026-12-03",
+    "description": "Advisory for the low pressure area in the Southwest Bay of Bengal",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Advisory_for_the_low_pressure_area_in_the_Southeast_Bay_of_Bengal_report_at_1700hrs_on_2026__1796299710.pdf",
+    "time_str": "17:30",
+    "ut": 1796299200.0
+  },
+  {
+    "doc_type": "lk_dmc_weather_forecasts",
+    "doc_id": "2026-12-03-17-30-weather-report",
+    "num": "17-30-weather-report",
+    "date_str": "2026-12-03",
+    "description": "Weather Report",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Weather_Report_at_1600hrs_on_2026__1796300015.pdf",
+    "time_str": "17:30",
+    "ut": 1796299200.0
+  },
+  {
+    "doc_type": "lk_dmc_weather_forecasts",
+    "doc_id": "2026-12-03-17-50-advisory-for-the--d16df79b",
+    "num": "17-50-advisory-for-the-low-pressure-area-in-the-southwest-bay-of-bengal-tamil",
+    "date_str": "2026-12-03",
+    "description": "Advisory for the low pressure area in the Southwest Bay of Bengal (Tamil)",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Advisory_for_the_low_pressure_area_in_the_Southeast_Bay_of_Bengal_-_AMBER_(Tamil)__1796301948.pdf",
+    "time_str": "17:50",
+    "ut": 1796300400.0
   }
 ]
