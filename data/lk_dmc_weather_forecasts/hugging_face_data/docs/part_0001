@@ -79198,5 +79198,29 @@
     "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Advisory_for_Thunderstoms_at_1200hrs_on_2026__1796366459.pdf",
     "time_str": "12:00",
     "ut": 1796365800.0
+  },
+  {
+    "doc_type": "lk_dmc_weather_forecasts",
+    "doc_id": "2026-12-04-14-00-weather-report",
+    "num": "14-00-weather-report",
+    "date_str": "2026-12-04",
+    "description": "weather Report",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Weather_forecast_at_1400hrs__1796374076.pdf",
+    "time_str": "14:00",
+    "ut": 1796373000.0
+  },
+  {
+    "doc_type": "lk_dmc_weather_forecasts",
+    "doc_id": "2026-12-04-14-30-weather-report-ta-18c0c38b",
+    "num": "14-30-weather-report-tamil-language",
+    "date_str": "2026-12-04",
+    "description": "Weather Report (Tamil Language)",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Weather_Report_at_1400hrs_on_2026__1796376532.pdf",
+    "time_str": "14:30",
+    "ut": 1796374800.0
   }
 ]
