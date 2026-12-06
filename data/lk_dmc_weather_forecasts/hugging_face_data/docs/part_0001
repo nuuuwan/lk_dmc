@@ -79414,5 +79414,17 @@
     "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Advisory_for_the_low_pressure_area_in_the_Southeast_Bay_of_Bengal_at_1630hrs_on_2026__1796556332.pdf",
     "time_str": "16:30",
     "ut": 1796554800.0
+  },
+  {
+    "doc_type": "lk_dmc_weather_forecasts",
+    "doc_id": "2026-12-06-18-45-weather-report",
+    "num": "18-45-weather-report",
+    "date_str": "2026-12-06",
+    "description": "Weather Report",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Weather_Report_at_1600hrs_on_2026__1796566256.pdf",
+    "time_str": "18:45",
+    "ut": 1796562900.0
   }
 ]
