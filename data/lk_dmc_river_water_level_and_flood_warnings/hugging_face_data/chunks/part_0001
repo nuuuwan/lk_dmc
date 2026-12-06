@@ -49948,5 +49948,41 @@
     "md5": "14b494af04b2647d8f23a0a0e12d48f3",
     "chunk_size_bytes": 1126,
     "chunk_text": "Mahaweli GangaPeradeniyam5.007.009.004.203.98Normal72.7\n\nMahaweli GangaNawalapitiyam3.505.006.001.701.65Normal22.3\n\nBadulu OyaThaldenam3.004.005.001.451.50Normal56.2\n\nYan Oya\n\n(RB 67)Yan OyaHorowpothanam6.007.5010.505.905.94Normal9.2\n\nMalwathu Oya\n\n(RB 90)Malwathu OyaThanthirimalem5.006.807.80-- 0.0\n\nMee Oya\n\n(RB 95)Mee OyaGalgamuwam4.845.948.00-- 1.7\n\nDeduru Oya\n\n(RB 99)Deduru OyaMoragaswewam4.756.007.004.164.19Normal0.3\n\nMaha OyaBadalgamam5.006.209.603.043.04Normal4.4\n\nMaha OyaGiriullam5.506.507.501.891.94Normal7.9\n\nAttanagalu Oya\n\n(RB 103)Attanagalu OyaDunamalem3.304.405.501.982.00Normal14.0\n\nPrepared by : K.K.C.U.Dilshan (H.A.)\n\nChecked by :P.A.G.Gayampath (H.A.)\n\nEng.L.S. Sooriyabandara`Director (Hydrology and Disaster Management)\n\nTributory/River\n\nGauging Station\n\nIslandwide Water Level & Rainfall Situation in Major Rivers\n\n12 Hr RF\n\nin mm at 9:00 PM\n\nMaha Oya\n\n(RB 102)\n\nKirindi Oya\n\n(RB 22)\n\nKelani Ganga\n\n(RB 01)\n\nGin Ganga\n\n(RB 09)\n\nKalu Ganga\n\n(RB 03)\n\nMahaweli Ganga\n\n(RB 60)\n\nRemarks\n\nWater\n\nLevel Rising or\n\nFalling\n\nRiver Basin\n\nWater Level at 8:00 PM\n\nWater Level at 9:00 PM\n\nNilwala Ganga\n\n(RB 12)"
+  },
+  {
+    "doc_type": "lk_dmc_river_water_level_and_flood_warnings",
+    "doc_id": "2026-12-07-00-30-water-level",
+    "num": "00-30-water-level",
+    "date_str": "2026-12-07",
+    "description": "Water level",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=277&report_type_id=6&lang=en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Water_level_&_Rainfall_2026__1796585184.pdf",
+    "time_str": "00:30",
+    "ut": 1796583600.0,
+    "chunk_id": "2026-12-07-00-30-water-level-0000",
+    "chunk_index": 0,
+    "language": "en",
+    "md5": "867ad2e65bc2de2241fd32f4f0398ffb",
+    "chunk_size_bytes": 2015,
+    "chunk_text": "==== BLOCKS ====\n\n0\n\nDATE :7-Dec-2026TIME :12:30 AM\n\nStationUnitAlert Level\n\nMinor\n\nFlood Level\n\nMajor\n\nFlood Level\n\nKelani GangaNagalagam Streetft4.005.007.002.502.60Normal-\n\nKelani GangaHanwellam6.507.509.501.822.04Normal7.7\n\nKelani GangaGlencoursem15.0015.5019.0010.9811.05Normal13.7\n\nKelani GangaKithulgalam3.004.006.001.851.85Normal35.0\n\nGurugoda OyaHolombuwam3.004.006.001.211.16Normal10.4\n\nSeethawaka GangaDeraniyagalam4.805.807.001.060.97Normal35.6\n\nKehelgamu OyaNorwoodm1.503.004.500.960.95Normal32.5\n\nKalu GangaPutupaulam3.004.005.000.750.79Normal7.6\n\nKalu GangaEllagawam10.0010.7012.205.785.87Normal12.3\n\nKalu GangaRathnapuram5.207.509.502.472.42Normal27.1\n\nMaguru GangaMaguram4.006.007.502.222.26Normal9.5\n\nKuda GangaKalawellawa (Millakanda)m5.006.508.003.263.24Normal11.5\n\nGin GangaBaddegamam3.504.005.002.502.54Normal21.4\n\nGin GangaThawalamam4.006.007.502.943.05Normal8.6\n\nNilwala GangaThalgahagodam1.401.702.801.541.56AlertRising17.5\n\nNilwala GangaPanadugamam5.006.007.506.016.07Minor FloodRising35.7\n\nNilwala GangaPitabeddaram4.005.006.503.753.75Normal24.1\n\nUrubokka GangaUrawam2.504.006.002.202.10Normal46.6\n\nWalawe Ganga\n\n(RB 18) Walawe GangaMoraketiyam3.005.007.002.402.45Normal5.7\n\nKirindi OyaThanamalwilam4.005.005.501.121.15Normal5.4\n\nKirindi OyaWellawayam4.405.405.901.141.16Normal14.9\n\nKuda OyaKuda Oyam6.908.408.801.681.66Normal12.3\n\nMenik Ganga\n\n(RB 26)Menik GangaKatharagamam4.004.606.500.040.05Normal12.8\n\nKumbukkan Oya\n\n(RB 31)Kumbukkan Oya Nakkalam5.006.007.502.022.16Normal32.8\n\nHeda Oya\n\n(RB 36)Heda Oya Siyambalanduwam4.506.007.002.923.00Normal42.2\n\nMaduru Oya\n\n(RB 54)Maduru Oya Padiyathalawam4.004.506.002.702.60Normal69.3\n\nMahaweli GangaManampitiya m3.004.306.004.354.41Minor FloodRising41.4\n\nMahaweli GangaWeraganthotam5.006.008.00-- 41.6\n\nMahaweli GangaPeradeniyam5.007.009.003.823.74Normal72.7\n\nMahaweli GangaNawalapitiyam3.505.006.001.531.48Normal22.6\n\nBadulu OyaThaldenam3.004.005.001.561.55Normal63.0\n\nYan Oya\n\n(RB 67)Yan OyaHorowpothanam6.007.5010.506.036.06AlertRising9.2"
+  },
+  {
+    "doc_type": "lk_dmc_river_water_level_and_flood_warnings",
+    "doc_id": "2026-12-07-00-30-water-level",
+    "num": "00-30-water-level",
+    "date_str": "2026-12-07",
+    "description": "Water level",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=277&report_type_id=6&lang=en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Water_level_&_Rainfall_2026__1796585184.pdf",
+    "time_str": "00:30",
+    "ut": 1796583600.0,
+    "chunk_id": "2026-12-07-00-30-water-level-0001",
+    "chunk_index": 1,
+    "language": "en",
+    "md5": "f589b7545112bfebc4890116bf0621aa",
+    "chunk_size_bytes": 1150,
+    "chunk_text": "Mahaweli GangaPeradeniyam5.007.009.003.823.74Normal72.7\n\nMahaweli GangaNawalapitiyam3.505.006.001.531.48Normal22.6\n\nBadulu OyaThaldenam3.004.005.001.561.55Normal63.0\n\nYan Oya\n\n(RB 67)Yan OyaHorowpothanam6.007.5010.506.036.06AlertRising9.2\n\nMalwathu Oya\n\n(RB 90)Malwathu OyaThanthirimalem5.006.807.80-- 0.0\n\nMee Oya\n\n(RB 95)Mee OyaGalgamuwam4.845.948.00-- 1.7\n\nDeduru Oya\n\n(RB 99)Deduru OyaMoragaswewam4.756.007.004.234.26Normal0.3\n\nMaha OyaBadalgamam5.006.209.603.033.05Normal4.4\n\nMaha OyaGiriullam5.506.507.503.263.55Normal7.9\n\nAttanagalu Oya\n\n(RB 103)Attanagalu OyaDunamalem3.304.405.502.022.02Normal14.0\n\nPrepared by : K.K.C.U.Dilshan (H.A.)\n\nChecked by :P.A.G.Gayampath (H.A.)\n\nEng.L.S. Sooriyabandara`Director (Hydrology and Disaster Management)\n\nTributory/River\n\nGauging Station\n\nIslandwide Water Level & Rainfall Situation in Major Rivers\n\n15 Hr RF\n\nin mm at\n\n12:00 Midnight\n\nMaha Oya\n\n(RB 102)\n\nKirindi Oya\n\n(RB 22)\n\nKelani Ganga\n\n(RB 01)\n\nGin Ganga\n\n(RB 09)\n\nKalu Ganga\n\n(RB 03)\n\nMahaweli Ganga\n\n(RB 60)\n\nRemarks\n\nWater\n\nLevel Rising or\n\nFalling\n\nRiver Basin\n\nWater Level at\n\n11:00\n\nPM\n\nWater Level at\n\n12:00 Midnight\n\nNilwala Ganga\n\n(RB 12)"
   }
 ]
