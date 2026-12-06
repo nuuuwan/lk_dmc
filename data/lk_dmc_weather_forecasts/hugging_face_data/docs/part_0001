@@ -79318,5 +79318,17 @@
     "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Weather_report_at_0615hrs__1796519650.pdf",
     "time_str": "06:30",
     "ut": 1796518800.0
+  },
+  {
+    "doc_type": "lk_dmc_weather_forecasts",
+    "doc_id": "2026-12-06-07-30-weather-forecast--2c978729",
+    "num": "07-30-weather-forecast-for-multiday-boats",
+    "date_str": "2026-12-06",
+    "description": "Weather forecast for Multiday Boats",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Weather_forecast_for_Multiday_Boats____1796525120.pdf",
+    "time_str": "07:30",
+    "ut": 1796522400.0
   }
 ]

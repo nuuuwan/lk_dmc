@@ -2,15 +2,15 @@
   "doc_class_label": "lk_dmc_weather_forecasts",
   "doc_class_emoji": "\u2614\ufe0f",
   "doc_class_description": "Weather Forecasts for various places in Sri Lanka.",
-  "time_updated": "2026-12-06 08:18:36",
-  "n_docs": 6610,
-  "n_docs_with_pdfs": 6610,
-  "n_docs_with_text": 6610,
+  "time_updated": "2026-12-06 10:16:57",
+  "n_docs": 6611,
+  "n_docs_with_pdfs": 6611,
+  "n_docs_with_text": 6611,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 5,
   "date_str_min": "2023-03-26",
   "date_str_max": "2026-12-06",
-  "dataset_size": 8177504923,
+  "dataset_size": 8180144764,
   "url_source_list": [
     "https://www.dmc.gov.lk"
   ],
@@ -21,14 +21,14 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_dmc_weather_forecasts",
-    "doc_id": "2026-12-06-06-30-weather-report-at-0630hrs",
-    "num": "06-30-weather-report-at-0630hrs",
+    "doc_id": "2026-12-06-07-30-weather-forecast--2c978729",
+    "num": "07-30-weather-forecast-for-multiday-boats",
     "date_str": "2026-12-06",
-    "description": "Weather Report at 0630hrs",
+    "description": "Weather forecast for Multiday Boats",
     "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
     "lang": "en",
-    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Weather_report_at_0615hrs__1796519650.pdf",
-    "time_str": "06:30",
-    "ut": 1796518800.0
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Weather_forecast_for_Multiday_Boats____1796525120.pdf",
+    "time_str": "07:30",
+    "ut": 1796522400.0
   }
 }
