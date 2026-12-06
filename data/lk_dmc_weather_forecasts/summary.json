@@ -2,15 +2,15 @@
   "doc_class_label": "lk_dmc_weather_forecasts",
   "doc_class_emoji": "\u2614\ufe0f",
   "doc_class_description": "Weather Forecasts for various places in Sri Lanka.",
-  "time_updated": "2026-12-06 16:17:21",
-  "n_docs": 6617,
-  "n_docs_with_pdfs": 6617,
-  "n_docs_with_text": 6617,
+  "time_updated": "2026-12-06 18:18:19",
+  "n_docs": 6618,
+  "n_docs_with_pdfs": 6618,
+  "n_docs_with_text": 6618,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 5,
   "date_str_min": "2023-03-26",
   "date_str_max": "2026-12-06",
-  "dataset_size": 8188885592,
+  "dataset_size": 8191467647,
   "url_source_list": [
     "https://www.dmc.gov.lk"
   ],
@@ -21,14 +21,14 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_dmc_weather_forecasts",
-    "doc_id": "2026-12-06-15-00-the-fishermen-bul-37c8b346",
-    "num": "15-00-the-fishermen-bulletin-for-strong-winds-and-rough-seas",
+    "doc_id": "2026-12-06-16-30-advisory-for-the--647be47c",
+    "num": "16-30-advisory-for-the-low-pressure-area-in-the-southeast-bay-of-bengal",
     "date_str": "2026-12-06",
-    "description": "The Fishermen bulletin for strong winds and rough seas",
+    "description": "Advisory for the low pressure area in the Southeast Bay of Bengal",
     "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
     "lang": "en",
-    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/FA20261206E__1796549649.pdf",
-    "time_str": "15:00",
-    "ut": 1796549400.0
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Advisory_for_the_low_pressure_area_in_the_Southeast_Bay_of_Bengal_at_1630hrs_on_2026__1796556332.pdf",
+    "time_str": "16:30",
+    "ut": 1796554800.0
   }
 }
