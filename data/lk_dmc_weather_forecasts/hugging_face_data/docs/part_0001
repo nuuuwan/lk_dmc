@@ -79330,5 +79330,29 @@
     "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Weather_forecast_for_Multiday_Boats____1796525120.pdf",
     "time_str": "07:30",
     "ut": 1796522400.0
+  },
+  {
+    "doc_type": "lk_dmc_weather_forecasts",
+    "doc_id": "2026-12-06-10-45-the-advisory-for--ba3d23e9",
+    "num": "10-45-the-advisory-for-the-lowpressure-area-in-the-southwest-bay-of-bengal",
+    "date_str": "2026-12-06",
+    "description": "The Advisory for the low-pressure area in the Southwest Bay of Bengal",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Advisory_for_the_low_pressure_area_in_the_Southeast_Bay_of_Bengal_at_1030hrs_on_2026__1796534627.pdf",
+    "time_str": "10:45",
+    "ut": 1796534100.0
+  },
+  {
+    "doc_type": "lk_dmc_weather_forecasts",
+    "doc_id": "2026-12-06-11-45-advisory-for-heavy-rain",
+    "num": "11-45-advisory-for-heavy-rain",
+    "date_str": "2026-12-06",
+    "description": "Advisory for Heavy Rain",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Heavy_Rain_Advisory_at_1100hrs_on_2026__1796538954.pdf",
+    "time_str": "11:45",
+    "ut": 1796537700.0
   }
 ]
