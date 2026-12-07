@@ -1,12 +1,12 @@
 # ☔️#SriLanka 🇱🇰 Dmc Weather Forecasts `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--07_14:21:03-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--07_16:17:39-green)
 
 [https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts)
 
 Weather Forecasts for various places in Sri Lanka.
 
-- [**6,622** documents](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts) (**8.2 GB**), from **2023-03-26** to **2026-12-07**, scraped from [https://www.dmc.gov.lk](https://www.dmc.gov.lk)
+- [**6,623** documents](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts) (**8.2 GB**), from **2023-03-26** to **2026-12-07**, scraped from [https://www.dmc.gov.lk](https://www.dmc.gov.lk)
 
 - In **JSON**, **PDF**, **TXT**, **Tables** (0%) & **🤗 Hugging Face**
 
@@ -19,15 +19,15 @@ Weather Forecasts for various places in Sri Lanka.
 ```json
 {
     "doc_type": "lk_dmc_weather_forecasts",
-    "doc_id": "2026-12-07-11-00-warning-for-the-d-66be23eb",
-    "num": "11-00-warning-for-the-depression-in-the-southwest-bay-of-bengal",
+    "doc_id": "2026-12-07-14-00-weather-report",
+    "num": "14-00-weather-report",
     "date_str": "2026-12-07",
-    "description": "Warning for the depression in the Southwest Bay of Bengal",
+    "description": "Weather Report",
     "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
     "lang": "en",
-    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Warning_for_the_depression_in_the_Southwest_Bay_of_Bengal_at_1100hrs_on_2026__1796624199.pdf",
-    "time_str": "11:00",
-    "ut": 1796621400.0
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Weather_Report_at_1400hrs_on_2026__1796634916.pdf",
+    "time_str": "14:00",
+    "ut": 1796632200.0
 }
 ```
 
@@ -42,6 +42,7 @@ Weather Forecasts for various places in Sri Lanka.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-07 | `14-00-weather-report` | Weather Report | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-07-14-00-weather-report)
 - 2026-12-07 | `11-00-warning-for-the-depression-in-the-southwest-bay-of-bengal` | Warning for the depression in the Southwest Bay of Bengal | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-07-11-00-warning-for-the-d-66be23eb)
 - 2026-12-07 | `07-00-weather-forecast-for-multiday-boats` | Weather forecast for Multiday boats | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-07-07-00-weather-forecast--317e3126)
 - 2026-12-07 | `05-30-weather-report` | Weather Report | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-07-05-30-weather-report)
@@ -61,7 +62,6 @@ Weather Forecasts for various places in Sri Lanka.
 - 2026-12-05 | `14-00-weather-report` | Weather Report | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-05-14-00-weather-report)
 - 2026-12-05 | `05-30-weather-report` | Weather Report | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-05-05-30-weather-report)
 - 2026-12-04 | `16-45-advisory-of-sea-areas-bay-of-bengal` | Advisory of Sea Areas Bay of Bengal | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-04-16-45-advisory-of-sea-a-177ae868)
-- 2026-12-04 | `16-00-weather-report` | Weather Report | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-04-16-00-weather-report)
 
 ---
 
