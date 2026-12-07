@@ -79450,5 +79450,17 @@
     "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Weather_forecast_for_Multiday_boats__1796609256.pdf",
     "time_str": "07:00",
     "ut": 1796607000.0
+  },
+  {
+    "doc_type": "lk_dmc_weather_forecasts",
+    "doc_id": "2026-12-07-11-00-warning-for-the-d-66be23eb",
+    "num": "11-00-warning-for-the-depression-in-the-southwest-bay-of-bengal",
+    "date_str": "2026-12-07",
+    "description": "Warning for the depression in the Southwest Bay of Bengal",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Warning_for_the_depression_in_the_Southwest_Bay_of_Bengal_at_1100hrs_on_2026__1796624199.pdf",
+    "time_str": "11:00",
+    "ut": 1796621400.0
   }
 ]
