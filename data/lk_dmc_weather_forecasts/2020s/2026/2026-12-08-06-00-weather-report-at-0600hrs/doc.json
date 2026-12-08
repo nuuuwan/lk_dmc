@@ -1,0 +1,12 @@
+{
+  "doc_type": "lk_dmc_weather_forecasts",
+  "doc_id": "2026-12-08-06-00-weather-report-at-0600hrs",
+  "num": "06-00-weather-report-at-0600hrs",
+  "date_str": "2026-12-08",
+  "description": "Weather report at 0600hrs",
+  "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
+  "lang": "en",
+  "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Weather_forecast_at_0600hrs__1796690841.pdf",
+  "time_str": "06:00",
+  "ut": 1796689800.0
+}
