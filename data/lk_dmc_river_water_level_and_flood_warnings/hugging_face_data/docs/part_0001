@@ -14674,5 +14674,29 @@
     "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Flood_warning_for_Kala_Oya_Basin_-_NO_02_(2026__1796739406.pdf",
     "time_str": "19:00",
     "ut": 1796736600.0
+  },
+  {
+    "doc_type": "lk_dmc_river_water_level_and_flood_warnings",
+    "doc_id": "2026-12-08-19-30-flood-warning-for-30b135a0",
+    "num": "19-30-flood-warning-for-amban-ganga-sub-basin--red",
+    "date_str": "2026-12-08",
+    "description": "Flood Warning for Amban Ganga Sub Basin - RED",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=277&report_type_id=6&lang=en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Flood_Warning_for_Amban_Ganga_Sub_basin_in_Mahaweli_River_Basin_-_No_02_2026__1796742430.pdf",
+    "time_str": "19:30",
+    "ut": 1796738400.0
+  },
+  {
+    "doc_type": "lk_dmc_river_water_level_and_flood_warnings",
+    "doc_id": "2026-12-08-21-30-water-level",
+    "num": "21-30-water-level",
+    "date_str": "2026-12-08",
+    "description": "water level",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=277&report_type_id=6&lang=en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Water_level_&_Rainfall_2026__1796746092.pdf",
+    "time_str": "21:30",
+    "ut": 1796745600.0
   }
 ]

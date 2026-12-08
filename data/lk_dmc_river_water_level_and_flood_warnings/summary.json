@@ -2,15 +2,15 @@
   "doc_class_label": "lk_dmc_river_water_level_and_flood_warnings",
   "doc_class_emoji": "\ud83d\udca7",
   "doc_class_description": "River Water Level and Flood Warnings for various places in Sri Lanka.",
-  "time_updated": "2026-12-08 20:07:28",
-  "n_docs": 1223,
-  "n_docs_with_pdfs": 1223,
-  "n_docs_with_text": 1223,
+  "time_updated": "2026-12-08 22:09:26",
+  "n_docs": 1225,
+  "n_docs_with_pdfs": 1225,
+  "n_docs_with_text": 1225,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2025-06-10",
   "date_str_max": "2026-12-08",
-  "dataset_size": 456583127,
+  "dataset_size": 458157176,
   "url_source_list": [
     "https://www.dmc.gov.lk"
   ],
@@ -21,14 +21,14 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_dmc_river_water_level_and_flood_warnings",
-    "doc_id": "2026-12-08-19-00-flood-warning-for-d1db74fb",
-    "num": "19-00-flood-warning-for-kala-oya-basin--02",
+    "doc_id": "2026-12-08-21-30-water-level",
+    "num": "21-30-water-level",
     "date_str": "2026-12-08",
-    "description": "Flood Warning for Kala Oya Basin - 02",
+    "description": "water level",
     "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=277&report_type_id=6&lang=en&limitstart=0",
     "lang": "en",
-    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Flood_warning_for_Kala_Oya_Basin_-_NO_02_(2026__1796739406.pdf",
-    "time_str": "19:00",
-    "ut": 1796736600.0
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Water_level_&_Rainfall_2026__1796746092.pdf",
+    "time_str": "21:30",
+    "ut": 1796745600.0
   }
 }
