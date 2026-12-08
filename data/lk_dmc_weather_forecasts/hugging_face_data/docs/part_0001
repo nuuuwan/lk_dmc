@@ -79498,5 +79498,17 @@
     "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Weather_forecast_at_0600hrs__1796690841.pdf",
     "time_str": "06:00",
     "ut": 1796689800.0
+  },
+  {
+    "doc_type": "lk_dmc_weather_forecasts",
+    "doc_id": "2026-12-08-10-30-warning-for-the-d-27422627",
+    "num": "10-30-warning-for-the-deep-depression-in-the-southwest-bay-of-bengal-red",
+    "date_str": "2026-12-08",
+    "description": "Warning for the Deep depression in the Southwest Bay of Bengal- Red",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Warning_for_the_Deep_depression_in_the_Southwest_Bay_of_Bengal-_Red_at_1030hrs_on_2026__1796707808.pdf",
+    "time_str": "10:30",
+    "ut": 1796706000.0
   }
 ]
