@@ -14638,5 +14638,41 @@
     "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Flood_warning_for_Yan_Oya_Basin_-_No_01_-_2026__1796733380.pdf",
     "time_str": "17:30",
     "ut": 1796731200.0
+  },
+  {
+    "doc_type": "lk_dmc_river_water_level_and_flood_warnings",
+    "doc_id": "2026-12-08-17-45-flood-warning-for-69167831",
+    "num": "17-45-flood-warning-for-mee-oya-basin",
+    "date_str": "2026-12-08",
+    "description": "Flood warning For Mee Oya Basin",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=277&report_type_id=6&lang=en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Flood_warning_for_Mee_Oya_Basin_-_No_01_-_2026__1796735515.pdf",
+    "time_str": "17:45",
+    "ut": 1796732100.0
+  },
+  {
+    "doc_type": "lk_dmc_river_water_level_and_flood_warnings",
+    "doc_id": "2026-12-08-18-30-water-level",
+    "num": "18-30-water-level",
+    "date_str": "2026-12-08",
+    "description": "water level",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=277&report_type_id=6&lang=en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Water_level_&_Rainfall_2026__1796736292.pdf",
+    "time_str": "18:30",
+    "ut": 1796734800.0
+  },
+  {
+    "doc_type": "lk_dmc_river_water_level_and_flood_warnings",
+    "doc_id": "2026-12-08-19-00-flood-warning-for-d1db74fb",
+    "num": "19-00-flood-warning-for-kala-oya-basin--02",
+    "date_str": "2026-12-08",
+    "description": "Flood Warning for Kala Oya Basin - 02",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=277&report_type_id=6&lang=en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Flood_warning_for_Kala_Oya_Basin_-_NO_02_(2026__1796739406.pdf",
+    "time_str": "19:00",
+    "ut": 1796736600.0
   }
 ]
