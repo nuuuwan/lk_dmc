@@ -14578,5 +14578,41 @@
     "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Water_level_&_Rainfall_2026__1796716443.pdf",
     "time_str": "12:30",
     "ut": 1796713200.0
+  },
+  {
+    "doc_type": "lk_dmc_river_water_level_and_flood_warnings",
+    "doc_id": "2026-12-08-14-30-flood-warning-for-9be3c341",
+    "num": "14-30-flood-warning-for-malwathu-oya-basin",
+    "date_str": "2026-12-08",
+    "description": "Flood Warning for Malwathu Oya Basin",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=277&report_type_id=6&lang=en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Flood_warning_for_Malwathu_Oya_Basin_-_NO_01_(2026__1796720995.pdf",
+    "time_str": "14:30",
+    "ut": 1796720400.0
+  },
+  {
+    "doc_type": "lk_dmc_river_water_level_and_flood_warnings",
+    "doc_id": "2026-12-08-15-00-flood-warning-for-a4453de8",
+    "num": "15-00-flood-warning-for-mundeni-aru-extended",
+    "date_str": "2026-12-08",
+    "description": "Flood Warning for Mundeni Aru (Extended)",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=277&report_type_id=6&lang=en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Flood_Warning__for_Mundeni_Aru_-_No_02_-_(Extended_warning)_2026__1796723660.pdf",
+    "time_str": "15:00",
+    "ut": 1796722200.0
+  },
+  {
+    "doc_type": "lk_dmc_river_water_level_and_flood_warnings",
+    "doc_id": "2026-12-08-15-30-water-level",
+    "num": "15-30-water-level",
+    "date_str": "2026-12-08",
+    "description": "water level",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=277&report_type_id=6&lang=en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Water_level_&_Rainfall_2026__1796724778.pdf",
+    "time_str": "15:30",
+    "ut": 1796724000.0
   }
 ]
