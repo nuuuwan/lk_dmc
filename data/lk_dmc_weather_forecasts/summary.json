@@ -2,7 +2,7 @@
   "doc_class_label": "lk_dmc_weather_forecasts",
   "doc_class_emoji": "\u2614\ufe0f",
   "doc_class_description": "Weather Forecasts for various places in Sri Lanka.",
-  "time_updated": "2026-12-08 08:19:23",
+  "time_updated": "2026-12-08 10:17:23",
   "n_docs": 6625,
   "n_docs_with_pdfs": 6625,
   "n_docs_with_text": 6625,
@@ -10,7 +10,7 @@
   "n_docs_with_tabular": 5,
   "date_str_min": "2023-03-26",
   "date_str_max": "2026-12-08",
-  "dataset_size": 8203775970,
+  "dataset_size": 8204697366,
   "url_source_list": [
     "https://www.dmc.gov.lk"
   ],
