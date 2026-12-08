@@ -1,12 +1,12 @@
 # 💧#SriLanka 🇱🇰 Dmc River Water Level And Flood Warnings `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--08_16:08:12-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--08_18:11:00-green)
 
 [https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_river_water_level_and_flood_warnings/data/lk_dmc_river_water_level_and_flood_warnings](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_river_water_level_and_flood_warnings/data/lk_dmc_river_water_level_and_flood_warnings)
 
 River Water Level and Flood Warnings for various places in Sri Lanka.
 
-- [**1,218** documents](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_river_water_level_and_flood_warnings/data/lk_dmc_river_water_level_and_flood_warnings) (**452.5 MB**), from **2025-06-10** to **2026-12-08**, scraped from [https://www.dmc.gov.lk](https://www.dmc.gov.lk)
+- [**1,220** documents](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_river_water_level_and_flood_warnings/data/lk_dmc_river_water_level_and_flood_warnings) (**454.5 MB**), from **2025-06-10** to **2026-12-08**, scraped from [https://www.dmc.gov.lk](https://www.dmc.gov.lk)
 
 - In **JSON**, **PDF**, **TXT** & **🤗 Hugging Face**
 
@@ -19,15 +19,15 @@ River Water Level and Flood Warnings for various places in Sri Lanka.
 ```json
 {
     "doc_type": "lk_dmc_river_water_level_and_flood_warnings",
-    "doc_id": "2026-12-08-15-30-water-level",
-    "num": "15-30-water-level",
+    "doc_id": "2026-12-08-17-30-flood-warning-for-yan-oya",
+    "num": "17-30-flood-warning-for-yan-oya",
     "date_str": "2026-12-08",
-    "description": "water level",
+    "description": "Flood Warning for Yan Oya",
     "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=277&report_type_id=6&lang=en&limitstart=0",
     "lang": "en",
-    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Water_level_&_Rainfall_2026__1796724778.pdf",
-    "time_str": "15:30",
-    "ut": 1796724000.0
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Flood_warning_for_Yan_Oya_Basin_-_No_01_-_2026__1796733380.pdf",
+    "time_str": "17:30",
+    "ut": 1796731200.0
 }
 ```
 
@@ -42,6 +42,8 @@ River Water Level and Flood Warnings for various places in Sri Lanka.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-08 | `17-30-flood-warning-for-yan-oya` | Flood Warning for Yan Oya | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_river_water_level_and_flood_warnings/data/lk_dmc_river_water_level_and_flood_warnings/2020s/2026/2026-12-08-17-30-flood-warning-for-yan-oya)
+- 2026-12-08 | `17-15-flood-warning-for-mahaweli-river--red` | Flood Warning for Mahaweli River - RED | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_river_water_level_and_flood_warnings/data/lk_dmc_river_water_level_and_flood_warnings/2020s/2026/2026-12-08-17-15-flood-warning-for-0c596dc5)
 - 2026-12-08 | `15-30-water-level` | water level | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_river_water_level_and_flood_warnings/data/lk_dmc_river_water_level_and_flood_warnings/2020s/2026/2026-12-08-15-30-water-level)
 - 2026-12-08 | `15-00-flood-warning-for-mundeni-aru-extended` | Flood Warning for Mundeni Aru (Extended) | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_river_water_level_and_flood_warnings/data/lk_dmc_river_water_level_and_flood_warnings/2020s/2026/2026-12-08-15-00-flood-warning-for-a4453de8)
 - 2026-12-08 | `14-30-flood-warning-for-malwathu-oya-basin` | Flood Warning for Malwathu Oya Basin | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_river_water_level_and_flood_warnings/data/lk_dmc_river_water_level_and_flood_warnings/2020s/2026/2026-12-08-14-30-flood-warning-for-9be3c341)
@@ -60,8 +62,6 @@ River Water Level and Flood Warnings for various places in Sri Lanka.
 - 2026-12-07 | `09-00-water-level` | Water level | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_river_water_level_and_flood_warnings/data/lk_dmc_river_water_level_and_flood_warnings/2020s/2026/2026-12-07-09-00-water-level)
 - 2026-12-07 | `06-30-water-level` | water level | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_river_water_level_and_flood_warnings/data/lk_dmc_river_water_level_and_flood_warnings/2020s/2026/2026-12-07-06-30-water-level)
 - 2026-12-07 | `00-30-water-level` | Water level | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_river_water_level_and_flood_warnings/data/lk_dmc_river_water_level_and_flood_warnings/2020s/2026/2026-12-07-00-30-water-level)
-- 2026-12-06 | `21-30-water-level` | water level | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_river_water_level_and_flood_warnings/data/lk_dmc_river_water_level_and_flood_warnings/2020s/2026/2026-12-06-21-30-water-level)
-- 2026-12-06 | `18-45-flood-warning-for-mahaweli-river-basin` | Flood Warning for Mahaweli River Basin | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_river_water_level_and_flood_warnings/data/lk_dmc_river_water_level_and_flood_warnings/2020s/2026/2026-12-06-18-45-flood-warning-for-5c645e71)
 
 ---
 
