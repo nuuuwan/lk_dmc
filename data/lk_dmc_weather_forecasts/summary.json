@@ -2,15 +2,15 @@
   "doc_class_label": "lk_dmc_weather_forecasts",
   "doc_class_emoji": "\u2614\ufe0f",
   "doc_class_description": "Weather Forecasts for various places in Sri Lanka.",
-  "time_updated": "2026-12-09 04:17:16",
-  "n_docs": 6631,
-  "n_docs_with_pdfs": 6631,
-  "n_docs_with_text": 6631,
+  "time_updated": "2026-12-09 06:30:59",
+  "n_docs": 6633,
+  "n_docs_with_pdfs": 6633,
+  "n_docs_with_text": 6633,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 5,
   "date_str_min": "2023-03-26",
-  "date_str_max": "2026-12-08",
-  "dataset_size": 8214462762,
+  "date_str_max": "2026-12-09",
+  "dataset_size": 8216849668,
   "url_source_list": [
     "https://www.dmc.gov.lk"
   ],
@@ -21,14 +21,14 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_dmc_weather_forecasts",
-    "doc_id": "2026-12-08-22-30-warning-for-the-c-d453d985",
-    "num": "22-30-warning-for-the-cyclonic-storm-in-the-southwest-bay-of-bengal",
-    "date_str": "2026-12-08",
-    "description": "Warning for the Cyclonic Storm in the Southwest Bay of Bengal",
+    "doc_id": "2026-12-09-05-30-weather-report",
+    "num": "05-30-weather-report",
+    "date_str": "2026-12-09",
+    "description": "Weather Report",
     "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
     "lang": "en",
-    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Warning_for_the_Deep_depression_in_the_Southwest_Bay_of_Bengal-_Red_at_1030hrs_on_2026__1796749381.pdf",
-    "time_str": "22:30",
-    "ut": 1796749200.0
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Weather_Report_at_0530hrs_on_2026__1796776027.pdf",
+    "time_str": "05:30",
+    "ut": 1796774400.0
   }
 }

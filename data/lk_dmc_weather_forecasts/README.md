@@ -1,12 +1,12 @@
 # ☔️#SriLanka 🇱🇰 Dmc Weather Forecasts `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--09_04:17:18-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--09_06:31:02-green)
 
 [https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts)
 
 Weather Forecasts for various places in Sri Lanka.
 
-- [**6,631** documents](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts) (**8.2 GB**), from **2023-03-26** to **2026-12-08**, scraped from [https://www.dmc.gov.lk](https://www.dmc.gov.lk)
+- [**6,633** documents](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts) (**8.2 GB**), from **2023-03-26** to **2026-12-09**, scraped from [https://www.dmc.gov.lk](https://www.dmc.gov.lk)
 
 - In **JSON**, **PDF**, **TXT**, **Tables** (0%) & **🤗 Hugging Face**
 
@@ -19,15 +19,15 @@ Weather Forecasts for various places in Sri Lanka.
 ```json
 {
     "doc_type": "lk_dmc_weather_forecasts",
-    "doc_id": "2026-12-08-22-30-warning-for-the-c-d453d985",
-    "num": "22-30-warning-for-the-cyclonic-storm-in-the-southwest-bay-of-bengal",
-    "date_str": "2026-12-08",
-    "description": "Warning for the Cyclonic Storm in the Southwest Bay of Bengal",
+    "doc_id": "2026-12-09-05-30-weather-report",
+    "num": "05-30-weather-report",
+    "date_str": "2026-12-09",
+    "description": "Weather Report",
     "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
     "lang": "en",
-    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Warning_for_the_Deep_depression_in_the_Southwest_Bay_of_Bengal-_Red_at_1030hrs_on_2026__1796749381.pdf",
-    "time_str": "22:30",
-    "ut": 1796749200.0
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Weather_Report_at_0530hrs_on_2026__1796776027.pdf",
+    "time_str": "05:30",
+    "ut": 1796774400.0
 }
 ```
 
@@ -42,6 +42,8 @@ Weather Forecasts for various places in Sri Lanka.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-09 | `05-30-weather-report` | Weather Report | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-09-05-30-weather-report)
+- 2026-12-09 | `04-00-warning-for-the-cyclonic-storm-in-the-southwest-bay-of-bengal-red` | Warning for the Cyclonic Storm in the Southwest Bay of Bengal :Red | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-09-04-00-warning-for-the-c-28becf66)
 - 2026-12-08 | `22-30-warning-for-the-cyclonic-storm-in-the-southwest-bay-of-bengal` | Warning for the Cyclonic Storm in the Southwest Bay of Bengal | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-08-22-30-warning-for-the-c-d453d985)
 - 2026-12-08 | `16-00-weather-report` | Weather Report | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-08-16-00-weather-report)
 - 2026-12-08 | `14-00-weather-forecast-tamil-language` | Weather Forecast (Tamil Language) | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-08-14-00-weather-forecast--eb2ff5a1)
@@ -60,8 +62,6 @@ Weather Forecasts for various places in Sri Lanka.
 - 2026-12-06 | `14-00-weather-report-tamil` | Weather Report Tamil | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-06-14-00-weather-report-tamil)
 - 2026-12-06 | `14-00-weather-report` | Weather Report | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-06-14-00-weather-report)
 - 2026-12-06 | `12-30-advisory-for-thunderstorm` | Advisory for Thunderstorm | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-06-12-30-advisory-for-thunderstorm)
-- 2026-12-06 | `11-45-advisory-for-heavy-rain` | Advisory for Heavy Rain | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-06-11-45-advisory-for-heavy-rain)
-- 2026-12-06 | `10-45-the-advisory-for-the-lowpressure-area-in-the-southwest-bay-of-bengal` | The Advisory for the low-pressure area in the Southwest Bay of Bengal | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-06-10-45-the-advisory-for--ba3d23e9)
 
 ---
 
