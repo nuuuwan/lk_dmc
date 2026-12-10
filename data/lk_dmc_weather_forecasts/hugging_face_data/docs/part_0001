@@ -79678,5 +79678,29 @@
     "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/\u0d85\u0db0\u0dca\u200d\u0dba\u0dba\u0db1_\u0db4\u0ddc\u0daf\u0dd4_\u0dc3\u0dc4\u0dad\u0dd2\u0d9a_\u0db4\u0dad\u0dca\u200d\u0dbb_\u0dc3\u0dcf\u0db8\u0dcf\u0db1\u0dca\u200d\u0dba_\u0db4\u0dd9\u0dc5_\u0dc0\u0dd2\u0db7\u0dcf\u0d9c\u0dba_-_2026__1796824491.pdf",
     "time_str": "19:00",
     "ut": 1796823000.0
+  },
+  {
+    "doc_type": "lk_dmc_weather_forecasts",
+    "doc_id": "2026-12-10-04-00-warning-for-the-c-b245f458",
+    "num": "04-00-warning-for-the-cyclonic-storm-in-the-southwest-bay-of-bengal",
+    "date_str": "2026-12-10",
+    "description": "Warning for the Cyclonic Storm in the Southwest Bay of Bengal",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Warning_for_the_Cyclonic_Storm_in_the_Southwest_Bay_of_Bengal_(Red)_at_0400hrs_on_2026__1796858837.pdf",
+    "time_str": "04:00",
+    "ut": 1796855400.0
+  },
+  {
+    "doc_type": "lk_dmc_weather_forecasts",
+    "doc_id": "2026-12-10-05-30-weather-report",
+    "num": "05-30-weather-report",
+    "date_str": "2026-12-10",
+    "description": "Weather Report",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Weather_Report_at_0530hrs_on_2026__1796862045.pdf",
+    "time_str": "05:30",
+    "ut": 1796860800.0
   }
 ]
