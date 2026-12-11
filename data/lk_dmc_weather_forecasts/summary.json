@@ -2,15 +2,15 @@
   "doc_class_label": "lk_dmc_weather_forecasts",
   "doc_class_emoji": "\u2614\ufe0f",
   "doc_class_description": "Weather Forecasts for various places in Sri Lanka.",
-  "time_updated": "2026-12-11 12:31:42",
-  "n_docs": 6654,
-  "n_docs_with_pdfs": 6653,
-  "n_docs_with_text": 6653,
+  "time_updated": "2026-12-11 14:22:30",
+  "n_docs": 6656,
+  "n_docs_with_pdfs": 6655,
+  "n_docs_with_text": 6655,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 5,
   "date_str_min": "2023-03-26",
   "date_str_max": "2026-12-11",
-  "dataset_size": 8250926277,
+  "dataset_size": 8253555887,
   "url_source_list": [
     "https://www.dmc.gov.lk"
   ],
@@ -21,14 +21,14 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_dmc_weather_forecasts",
-    "doc_id": "2026-12-11-11-00-special-weather-b-69cc7fca",
-    "num": "11-00-special-weather-bulletin-tamil-language",
+    "doc_id": "2026-12-11-12-30-warning-for-the-s-8cb90dfc",
+    "num": "12-30-warning-for-the-severe-cyclonic-storm-in-the-southeast-arabian-sea",
     "date_str": "2026-12-11",
-    "description": "Special Weather Bulletin (Tamil language)",
+    "description": "Warning for the Severe Cyclonic Storm in the Southeast Arabian sea",
     "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
     "lang": "en",
-    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Special_Weather_Bulletin_at_0930_hrs_on_2026__1796967660.pdf",
-    "time_str": "11:00",
-    "ut": 1796967000.0
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Warning_for_the_Severe_Cyclonic_Storm_in_the_Southeast_Arabian_sea_at_11__1796974071.pdf",
+    "time_str": "12:30",
+    "ut": 1796972400.0
   }
 }

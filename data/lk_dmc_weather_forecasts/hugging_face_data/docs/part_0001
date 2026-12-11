@@ -79846,5 +79846,29 @@
     "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Special_Weather_Bulletin_at_0930_hrs_on_2026__1796967660.pdf",
     "time_str": "11:00",
     "ut": 1796967000.0
+  },
+  {
+    "doc_type": "lk_dmc_weather_forecasts",
+    "doc_id": "2026-12-11-12-30-warning-for-the-s-63790dfa",
+    "num": "12-30-warning-for-the-severe-cyclonic-storm-in-the-southeast-arabian-sea-tamil-language",
+    "date_str": "2026-12-11",
+    "description": "Warning for the Severe Cyclonic Storm in the Southeast Arabian sea (Tamil Language)",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Warning_for_the_Severe_Cyclonic_Storm_in_the_Southeast_Arabian_sea_at_11__1796974217.pdf",
+    "time_str": "12:30",
+    "ut": 1796972400.0
+  },
+  {
+    "doc_type": "lk_dmc_weather_forecasts",
+    "doc_id": "2026-12-11-12-30-warning-for-the-s-8cb90dfc",
+    "num": "12-30-warning-for-the-severe-cyclonic-storm-in-the-southeast-arabian-sea",
+    "date_str": "2026-12-11",
+    "description": "Warning for the Severe Cyclonic Storm in the Southeast Arabian sea",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Warning_for_the_Severe_Cyclonic_Storm_in_the_Southeast_Arabian_sea_at_11__1796974071.pdf",
+    "time_str": "12:30",
+    "ut": 1796972400.0
   }
 ]
