@@ -2,15 +2,15 @@
   "doc_class_label": "lk_dmc_river_water_level_and_flood_warnings",
   "doc_class_emoji": "\ud83d\udca7",
   "doc_class_description": "River Water Level and Flood Warnings for various places in Sri Lanka.",
-  "time_updated": "2026-12-11 22:10:57",
-  "n_docs": 1249,
-  "n_docs_with_pdfs": 1249,
-  "n_docs_with_text": 1249,
+  "time_updated": "2026-12-12 00:11:27",
+  "n_docs": 1250,
+  "n_docs_with_pdfs": 1250,
+  "n_docs_with_text": 1250,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2025-06-10",
-  "date_str_max": "2026-12-11",
-  "dataset_size": 465869642,
+  "date_str_max": "2026-12-12",
+  "dataset_size": 466452539,
   "url_source_list": [
     "https://www.dmc.gov.lk"
   ],
@@ -21,14 +21,14 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_dmc_river_water_level_and_flood_warnings",
-    "doc_id": "2026-12-11-21-30-water-level",
-    "num": "21-30-water-level",
-    "date_str": "2026-12-11",
-    "description": "water level",
+    "doc_id": "2026-12-12-11-30-flood-warning-mah-031c1725",
+    "num": "11-30-flood-warning-mahaweli-river",
+    "date_str": "2026-12-12",
+    "description": "Flood Warning Mahaweli River",
     "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=277&report_type_id=6&lang=en&limitstart=0",
     "lang": "en",
-    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Water_level_&_Rainfall_2026__1797006000.pdf",
-    "time_str": "21:30",
-    "ut": 1797004800.0
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Flood_Warning__for_Mahaweli_River_-_No_03_-_2026__1797014078.pdf",
+    "time_str": "11:30",
+    "ut": 1797055200.0
   }
 }
