@@ -2,15 +2,15 @@
   "doc_class_label": "lk_dmc_landslide_warnings",
   "doc_class_emoji": "\ud83d\uddfb",
   "doc_class_description": "Landslide Warnings including early warnings, locations of potential risk, areas and places which need special attention, and automated landslide early warning map.",
-  "time_updated": "2026-12-15 16:07:49",
-  "n_docs": 781,
-  "n_docs_with_pdfs": 781,
-  "n_docs_with_text": 781,
+  "time_updated": "2026-12-15 18:14:52",
+  "n_docs": 782,
+  "n_docs_with_pdfs": 782,
+  "n_docs_with_text": 782,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 8,
   "date_str_min": "2019-09-26",
-  "date_str_max": "2026-12-14",
-  "dataset_size": 582970076,
+  "date_str_max": "2026-12-15",
+  "dataset_size": 583407231,
   "url_source_list": [
     "https://www.dmc.gov.lk"
   ],
@@ -21,14 +21,14 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_dmc_landslide_warnings",
-    "doc_id": "2026-12-14-16-00-landslide-early-w-b9781d94",
+    "doc_id": "2026-12-15-16-00-landslide-early-w-b9781d94",
     "num": "16-00-landslide-early-warning-report",
-    "date_str": "2026-12-14",
+    "date_str": "2026-12-15",
     "description": "Landslide early warning report",
     "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=276&report_type_id=5&lang=en&limitstart=0",
     "lang": "en",
-    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Landslide_early_warning_report_at_1600hrs_on_2026__1797244742.pdf",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Landslide_early_warning_report_at_1600hrs_on_2026__1797331531.pdf",
     "time_str": "16:00",
-    "ut": 1797244200.0
+    "ut": 1797330600.0
   }
 }
