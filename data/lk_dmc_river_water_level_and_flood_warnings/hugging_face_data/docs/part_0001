@@ -15322,5 +15322,29 @@
     "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Water_level_&_Rainfall_2026__1797276622.pdf",
     "time_str": "00:30",
     "ut": 1797274800.0
+  },
+  {
+    "doc_type": "lk_dmc_river_water_level_and_flood_warnings",
+    "doc_id": "2026-12-15-03-30-water-level",
+    "num": "03-30-water-level",
+    "date_str": "2026-12-15",
+    "description": "water level",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=277&report_type_id=6&lang=en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Water_level_&_Rainfall_2026__1797291147.pdf",
+    "time_str": "03:30",
+    "ut": 1797285600.0
+  },
+  {
+    "doc_type": "lk_dmc_river_water_level_and_flood_warnings",
+    "doc_id": "2026-12-15-05-30-weather-report",
+    "num": "05-30-weather-report",
+    "date_str": "2026-12-15",
+    "description": "Weather Report",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=277&report_type_id=6&lang=en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Weather_report_at_0530_hrs_on_2026__1797294669.pdf",
+    "time_str": "05:30",
+    "ut": 1797292800.0
   }
 ]
