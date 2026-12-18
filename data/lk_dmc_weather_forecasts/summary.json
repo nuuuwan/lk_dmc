@@ -2,15 +2,15 @@
   "doc_class_label": "lk_dmc_weather_forecasts",
   "doc_class_emoji": "\u2614\ufe0f",
   "doc_class_description": "Weather Forecasts for various places in Sri Lanka.",
-  "time_updated": "2026-12-18 06:26:30",
-  "n_docs": 6694,
-  "n_docs_with_pdfs": 6693,
-  "n_docs_with_text": 6693,
+  "time_updated": "2026-12-18 08:17:28",
+  "n_docs": 6696,
+  "n_docs_with_pdfs": 6695,
+  "n_docs_with_text": 6695,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 5,
   "date_str_min": "2023-03-26",
-  "date_str_max": "2026-12-17",
-  "dataset_size": 8305565409,
+  "date_str_max": "2026-12-18",
+  "dataset_size": 8308507259,
   "url_source_list": [
     "https://www.dmc.gov.lk"
   ],
@@ -21,14 +21,14 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_dmc_weather_forecasts",
-    "doc_id": "2026-12-17-16-00-weather-forecast",
-    "num": "16-00-weather-forecast",
-    "date_str": "2026-12-17",
-    "description": "Weather Forecast",
+    "doc_id": "2026-12-18-07-00-weather-forecast--0ef85da7",
+    "num": "07-00-weather-forecast-for-multiday-boats-for-the-sea-areas",
+    "date_str": "2026-12-18",
+    "description": "Weather forecast for multi-day boats For the sea areas",
     "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
     "lang": "en",
-    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Weather_Report_at_1600hrs_on_2026__1797503223.pdf",
-    "time_str": "16:00",
-    "ut": 1797503400.0
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Weather_forecast_for_multi-day_boats_For_the_sea_areas_at_0700hrs_on_18__1797559066.pdf",
+    "time_str": "07:00",
+    "ut": 1797557400.0
   }
 }
