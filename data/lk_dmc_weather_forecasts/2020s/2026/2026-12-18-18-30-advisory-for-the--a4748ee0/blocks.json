@@ -1,0 +1,847 @@
+[
+  {
+    "page_number": 0,
+    "bbox": [
+      46.2,
+      790.39,
+      129.77,
+      803.33
+    ],
+    "text": "www.meteo.gov.lk",
+    "fonts": [
+      "Cambria"
+    ],
+    "sizes": [
+      9.960000038146973,
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 0,
+    "bbox": [
+      46.2,
+      806.35,
+      158.57,
+      819.29
+    ],
+    "text": "https://was.meteo.gov.lk",
+    "fonts": [
+      "Cambria"
+    ],
+    "sizes": [
+      9.960000038146973,
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 0,
+    "bbox": [
+      406.15,
+      790.15,
+      561.37,
+      803.09
+    ],
+    "text": "\u0d9a\u0dcf\u0dbd\u0d9c\u0dd4\u0dab\u0dc0\u0dd2\u0daf\u0dca\u200d\u0dba\u0dcf\u0da5: Udeni Weerasinghe",
+    "fonts": [
+      "Cambria",
+      "Iskoola Pota"
+    ],
+    "sizes": [
+      9.960000038146973,
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 0,
+    "bbox": [
+      501.34,
+      806.35,
+      561.37,
+      819.29
+    ],
+    "text": "0112686686",
+    "fonts": [
+      "Cambria"
+    ],
+    "sizes": [
+      9.960000038146973,
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 0,
+    "bbox": [
+      64.7,
+      129.81,
+      348.39,
+      209.71
+    ],
+    "text": "\u0d9c\u0dd2\u0db1\u0dd2\u0d9a \u0ddc\u0db1\u0daf\u0dd2\u0d9c \u0d9a \u0dd9\u0d82\u0d9c\u0ddc\u0dbd \u0d9a \u0ddc\u0d9a\u0dca \u0db8\u0dd4\u0dc4\u0dd4\u0daf\u0dd4 \u0db4\u0dca\u200d\u0dbb\u0d9a\u0dda\u0dc1\u0dba \u0d86\u0dc1\u0dca\u200d\u0dbb\u0dd2\u0dad\u0dc0 \u0db4\u0dc0\u0dad\u0dd2\u0db1 \u0d85\u0da9\u0dd4 \u0db4\u0dd3\u0da9\u0db1 \u0dbd\u0ddc\u0db4\u0dba \u0db4\u0dd2\u0dbd\u0dd2 \u0db3 \u0d85\u0dc0\u0dc0\u0ddc\u0daf\u0ddc\u0dad\u0dca\u0db8 \u0db1\u0dd2\u0d9a\u0dda\u0daf\u0db1\u0dba \u0ddc\u0dbd\u0d9c\u0dd4\u0dab \u0dc0\u0dd2\u0daf\u0dba\u0ddc \u0d9a\u0daf\u0db4\u0ddc\u0dbb\u0dca\u0dad\u0d9a\u0dda\u0db1\u0dca\u0dad\u0dd4\u0dc0 \u0dc3\u0dca\u0dc0\u0ddc\u0db7\u0ddc\u0dc0\u0dd2 \u0dc0\u0dd2\u0db4\u0dad\u0dca \u0db4\u0dd2\u0dc5\u0dd2 \u0daf \u0db4\u0dd6\u0dbb\u0dca\u0dc0 \u0d85\u0db1\u0dd4\u0dbb\u0dd4 \u0d87\u0d9f\u0dc0\u0dd3\u0d9a\u0dda \u0db8\u0db0\u0dca\u200d\u0dba\u0dc3\u0dca\u0dae\u0ddc\u0db1\u0dba",
+    "fonts": [
+      "Cambria",
+      "Cambria,Bold",
+      "Iskoola Pota,Bold"
+    ],
+    "sizes": [
+      9.960000038146973,
+      11.039999961853027,
+      15.960000038146973
+    ]
+  },
+  {
+    "page_number": 0,
+    "bbox": [
+      53.88,
+      228.12,
+      151.13,
+      257.02
+    ],
+    "text": "\u0db1\u0dd2\u0d9a\u0dd4\u0dad\u0dca \u0d9a \u0dca 18 \u0d9a\u0daf\u0dc3\u0dd0\u0dda \u0dbb\u0dca 2026",
+    "fonts": [
+      "Cambria",
+      "Cambria,Bold",
+      "Iskoola Pota,Bold"
+    ],
+    "sizes": [
+      9.0,
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 0,
+    "bbox": [
+      80.9,
+      257.76,
+      124.13,
+      270.7
+    ],
+    "text": "05:30 PM",
+    "fonts": [
+      "Cambria"
+    ],
+    "sizes": [
+      9.960000038146973,
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 0,
+    "bbox": [
+      184.7,
+      228.24,
+      281.96,
+      257.14
+    ],
+    "text": "\u0dc0\u0dbd\u0dd9\u0d82\u0d9c\u0dd4 \u0dc0\u0db1\u0dca\u0dad\u0d9a\u0db1\u0dca\u0dad (\u0dc3\u0dd2\u0da7) 18 \u0d9a\u0daf\u0dc3\u0dd0\u0dda \u0dbb\u0dca 2026",
+    "fonts": [
+      "Cambria",
+      "Cambria,Bold",
+      "Iskoola Pota,Bold"
+    ],
+    "sizes": [
+      9.0,
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 0,
+    "bbox": [
+      211.73,
+      257.88,
+      254.96,
+      270.82
+    ],
+    "text": "05:30 PM",
+    "fonts": [
+      "Cambria"
+    ],
+    "sizes": [
+      9.960000038146973,
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 0,
+    "bbox": [
+      315.67,
+      228.24,
+      412.9,
+      257.14
+    ],
+    "text": "\u0dc0\u0dbd\u0dd9\u0d82\u0d9c\u0dd4 \u0dc0\u0db1\u0dca\u0dad\u0d9a\u0db1\u0dca\u0dad (\u0daf\u0d9a\u0dca\u0dc0\u0ddc) 19 \u0d9a\u0daf\u0dc3\u0dd0\u0dda \u0dbb\u0dca 2026",
+    "fonts": [
+      "Cambria",
+      "Cambria,Bold",
+      "Iskoola Pota,Bold"
+    ],
+    "sizes": [
+      9.0,
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 0,
+    "bbox": [
+      342.67,
+      257.88,
+      385.9,
+      270.82
+    ],
+    "text": "05:30 PM",
+    "fonts": [
+      "Cambria"
+    ],
+    "sizes": [
+      9.960000038146973,
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 0,
+    "bbox": [
+      435.07,
+      228.12,
+      555.37,
+      256.87
+    ],
+    "text": "\u0db1\u0dd2\u0d9a\u0dda\u0daf\u0db1 \u0d85\u0dd9\u0d82 \u0dba TCA/26/12/18/01-SI",
+    "fonts": [
+      "Cambria",
+      "Cambria,Bold",
+      "Iskoola Pota,Bold"
+    ],
+    "sizes": [
+      9.0,
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 0,
+    "bbox": [
+      49.44,
+      258.48,
+      496.45,
+      290.28
+    ],
+    "text": "\u0dc3\u0dd6\u0daf\u0ddc\u0db1\u0dda \u0dc0\u0db1\u0dca\u0dad\u0db1!",
+    "fonts": [
+      "Cambria",
+      "Iskoola Pota,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.960000038146973,
+      14.039999961853027
+    ]
+  },
+  {
+    "page_number": 0,
+    "bbox": [
+      36.0,
+      300.99,
+      562.27,
+      363.46
+    ],
+    "text": "\u0dc1\u0dca\u200d\u0dbb\u0dd3 \u0dbd \u0d9a\u0dcf\u0dc0\u0da7 \u0d9c\u0dd2\u0db1\u0dd2\u0d9a\u0ddc\u0d9a\u0dcf\u0dab \u0d9a\u0ddc\u0daf\u0dca\u200d\u0dc3\u0dd2\u0db1\u0dca \u0db4\u0dc4\u0dbd \u0dc0\u0dcf\u0dba\u0dd4\u0d9a\u0ddc \u0dcf \u0dbd\u0d9a\u0ddc \u0db4 \u0dc0\u0dad\u0dd2 \u0d9a \u0dc5\u0db9\u0dd2\u0dbd\u0dd2 \u0dc3 \u0dc0\u0db7\u0dcf\u0dc0\u0dba, \u0d9a\u0ddc\u0dda \u0dc0\u0db1 \u0dc0\u0dd2\u0da7 \u0d85\u0da9\u0dd4 \u0db4\u0dd3\u0da9\u0db1 \u0dad\u0dad\u0dca\u0dad\u0dad\u0dca\u0dad\u0dc0\u0dba\u0d9a\u0dca \u0daf\u0dca\u200d\u0d9a\u0dca\u0dc0\u0dcf \u0dc0\u0dbb\u0dca\u0db0\u0db1\u0dba \u0dc0\u0dd3 \u0d87\u0dad. \u0d9a\u0ddc\u0dd9\u0dd9 \u0db4\u0daf\u0dca\u0db0\u0dad\u0dd2\u0dba \u0dc4\u0dda\u0db6\u0db1\u0dca\u0d9a\u0ddc\u0dad\u0dcf\u0da7 \u0dc3\u0dd2\u0da7 \u0d9a\u0dd2\u0d9a\u0ddc\u0dbd\u0dcf \u0db8\u0dd3\u0da7\u0dbb\u0dca 600\u0d9a\u0dca \u0db4\u0dd9\u0dab \u0d9c\u0dd2\u0dab\u0dd2\u0d9a\u0ddc\u0d9a\u0dcf\u0db1 \u0d9a\u0ddc\u0daf\u0dca\u200d\u0dc3\u0dd2\u0db1\u0dca \u0d9a\u0ddc\u0d9a\u0dca\u0db1\u0dca\u0dbb \u0dad \u0dc0\u0dd3 \u0db4\u0dc0\u0dad\u0dd3. \u0d9a\u0ddc\u0dd9\u0dd9 \u0db4\u0daf\u0dca\u0db0\u0dad\u0dd2\u0d9a\u0ddc \u0db6\u0dbd\u0db4\u0dd1\u0dd9 \u0d9a\u0ddc\u0dc4 \u0dad\u0dd4\u0d9a\u0ddc\u0dc0\u0db1\u0dca \u0daf\u0dd2\u0dc0\u0dba\u0dd2\u0db1\u0da7 \u0daf\u0dca\u200d\u0d9a\u0dd4\u0dab\u0dd4 \u0dc3\u0dc4 \u0d8a\u0da7 \u0dba\u0dcf\u0db6\u0daf\u0dca\u200d \u0d9c\u0dd2\u0db1\u0dd2\u0d9a\u0ddc\u0d9a\u0dcf\u0db1\u0daf\u0dd2 \u0d9a\u0ddc\u0db6 \u0dcf\u0dbd \u0d9a\u0ddc\u0db6\u0dcf\u0d9a\u0dca\u0d9a \u0db8\u0dd4\u0dc4\u0dd4\u0daf\u0dd4 \u0db4\u0dca\u200d\u0dbb\u0d9a\u0ddc\u0daf\u0dca\u0dc1\u0dc0\u0dbd \u0dad\u0daf\u0dca\u200d \u0dc3\u0dd4\u0dc5 \u0d87\u0dad\u0dd2\u0dc0\u0dd2\u0dba \u0dc4 \u0d9a\u0dd2 \u0d85\u0dad\u0dbb \u0db8\u0dd4\u0dc4\u0dd4\u0daf\u0dd4 \u0db4\u0dca\u200d\u0dbb\u0d9a\u0ddc\u0daf\u0dca\u0dc1 \u0dbb\u0dc5\u0dd4 \u0dc0\u0dd3\u0d9a\u0ddc\u0dda \u0dc4 \u0d9a\u0dd2\u0dba\u0dcf\u0dc0\u0d9a\u0dca \u0db4\u0dc0\u0dad\u0dd3.",
+    "fonts": [
+      "Cambria",
+      "Iskoola Pota",
+      "Iskoola Pota,Bold"
+    ],
+    "sizes": [
+      5.039999961853027,
+      11.520000457763672,
+      12.0
+    ]
+  },
+  {
+    "page_number": 0,
+    "bbox": [
+      36.0,
+      635.38,
+      499.18,
+      662.55
+    ],
+    "text": "\u0d85\u0daf\u0dca\u200d(18) \u0daf\u0dd2\u0db1 \u0daf\u0dca\u200d\u0dad\u0dca\u0dad\u0dad \u0dd9\u0dad \u0db4\u0daf\u0dca\u200d\u0db1\u0dda\u0dc0 \u0d89\u0daf\u0dd2\u0dbb\u0dd2 \u0db4 \u0dba 168 \u0dad\u0dd4\u0dc5 \u0db4\u0dd3\u0da9\u0db1 \u0d85\u0dc0\u0db4\u0dcf\u0dad\u0dba\u0d9a\u0dca \u0daf\u0dca\u200d\u0d9a\u0dca\u0dc0\u0dcf \u0dc0\u0dbb\u0dca\u0db0\u0db1\u0dba \u0dc0\u0dd3\u0d9a\u0ddc\u0dda \u0dc3\u0dda\u0db7\u0dcf\u0dc0\u0dd2\u0dad\u0dcf\u0dc0",
+    "fonts": [
+      "Cambria",
+      "Iskoola Pota"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 0,
+    "bbox": [
+      55.56,
+      663.05,
+      165.62,
+      688.47
+    ],
+    "text": "\u0d89\u0daf\u0dd2\u0dbb\u0dd2 \u0db4 \u0dba 24 \u0d89\u0daf\u0dd2\u0dbb\u0dd2 \u0db4 \u0dba 24-48",
+    "fonts": [
+      "Cambria",
+      "Iskoola Pota"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 0,
+    "bbox": [
+      187.85,
+      663.1,
+      228.65,
+      688.47
+    ],
+    "text": "\u0d89\u0daf\u0dd2\u0dbb\u0dd2 \u0db4 \u0dba 48-72",
+    "fonts": [
+      "Cambria",
+      "Iskoola Pota"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 0,
+    "bbox": [
+      250.85,
+      662.45,
+      293.96,
+      688.47
+    ],
+    "text": "\u0d89\u0daf\u0dd2\u0dbb\u0dd2 \u0db4 \u0dba 72-96",
+    "fonts": [
+      "Cambria",
+      "Iskoola Pota"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 0,
+    "bbox": [
+      318.31,
+      662.45,
+      361.42,
+      688.47
+    ],
+    "text": "\u0d89\u0daf\u0dd2\u0dbb\u0dd2 \u0db4 \u0dba 96-120",
+    "fonts": [
+      "Cambria",
+      "Iskoola Pota"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 0,
+    "bbox": [
+      385.87,
+      662.45,
+      436.06,
+      688.71
+    ],
+    "text": "\u0d89\u0daf\u0dd2\u0dbb\u0dd2 \u0db4 \u0dba 120-144",
+    "fonts": [
+      "Cambria",
+      "Iskoola Pota"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 0,
+    "bbox": [
+      74.78,
+      662.45,
+      508.33,
+      701.43
+    ],
+    "text": "\u0d89\u0daf\u0dd2\u0dbb\u0dd2 \u0db4 \u0dba 144-168 \u0db1 \u0dad \u0db1 \u0dad \u0db1 \u0dad \u0db1 \u0dad \u0db1 \u0dad \u0db1 \u0dad \u0db1 \u0dad",
+    "fonts": [
+      "Cambria",
+      "Iskoola Pota"
+    ],
+    "sizes": [
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 0,
+    "bbox": [
+      36.0,
+      706.47,
+      562.44,
+      741.89
+    ],
+    "text": "\u0d9a\u0dda \u0dc3\u0dda \u0db1\u0dca\u0dad\u0db0\u0dca\u200d\u0d9a\u0dba\u0db1\u0dca\u0dad \u0ddc\u0dbd\u0d9c\u0dd4\u0dab \u0dc0\u0dd2\u0daf\u0dba\u0ddc \u0d9a\u0daf\u0db4\u0ddc\u0dbb\u0dca\u0dad\u0d9a\u0dda\u0db1\u0dca\u0dad\u0dd4\u0dc0 \u0dc0\u0dd2\u0dc3\u0dd2\u0db1\u0dca\u0dad \u0db1\u0dd2\u0d9a\u0dd4\u0dad\u0dca \u0dbb\u0db1\u0dd4 \u0dbd \u0db1 \u0d89\u0daf\u0dd2\u0dbb\u0dd2 \u0d85\u0db1\u0ddc\u0dc0\u0dd0\u0d9a\u0dd2 \u0dc3\u0dc4 \u0db1\u0dd2\u0d9a\u0dda\u0daf\u0db1 \u0db4\u0dd2\u0dc5\u0dd2 \u0db3\u0dc0 \u0d85\u0dc0\u0db0\u0dca\u200d\u0ddc\u0db1\u0d9a\u0dba\u0db1\u0dca\u0dad \u0db4\u0dc3\u0dd4\u0dc0\u0db1 \u0d9a\u0dbd\u0dc3 \u0db0\u0dd3\u0dc0\u0dbb \u0dc3\u0dc4 \u0db1\u0ddc\u0dc0\u0dd4 \u0db4\u0dca\u200d\u0dbb\u0da2\u0ddc\u0dc0\u0d9a\u0d9c\u0db1\u0dca\u0dad \u0d89\u0dbd\u0dca\u0dbd\u0ddc \u0dc3\u0dd2\u0da7\u0dd2\u0db1\u0dd4 \u0dbd\u0dd0\u0d9a\u0dda.",
+    "fonts": [
+      "Cambria,Bold",
+      "Iskoola Pota",
+      "Iskoola Pota,Bold"
+    ],
+    "sizes": [
+      0.9599999785423279,
+      5.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 0,
+    "bbox": [
+      36.0,
+      741.85,
+      379.42,
+      762.17
+    ],
+    "text": "\u0db8\u0dd3\u0dc5\u0d9f \u0db1\u0dd2\u0d9a\u0ddc\u0dda\u0daf\u0dca\u200d\u0db1\u0dba 2026 \u0d9a\u0ddc\u0daf\u0dca\u200d\u0dc3 \u0dda\u0db6\u0dbb\u0dca 19 \u0dc0\u0db1 \u0daf\u0dd2\u0db1 \u0db4.\u0dc0. 05.30 \u0da7 \u0db1\u0dd2\u0d9a\u0dd4\u0dad\u0dca\u0dad \u0d9a\u0ddc\u0d9a\u0d9a\u0ddc\u0dbb\u0dca.",
+    "fonts": [
+      "Cambria",
+      "Iskoola Pota"
+    ],
+    "sizes": [
+      5.039999961853027,
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 1,
+    "bbox": [
+      46.2,
+      790.39,
+      129.77,
+      803.33
+    ],
+    "text": "www.meteo.gov.lk",
+    "fonts": [
+      "Cambria"
+    ],
+    "sizes": [
+      9.960000038146973,
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 1,
+    "bbox": [
+      46.2,
+      806.35,
+      158.57,
+      819.29
+    ],
+    "text": "https://was.meteo.gov.lk",
+    "fonts": [
+      "Cambria"
+    ],
+    "sizes": [
+      9.960000038146973,
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 1,
+    "bbox": [
+      386.11,
+      790.39,
+      561.37,
+      803.33
+    ],
+    "text": "Duty Meteorologist: Udeni Weerasinghe",
+    "fonts": [
+      "Cambria"
+    ],
+    "sizes": [
+      9.960000038146973,
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 1,
+    "bbox": [
+      501.34,
+      806.35,
+      561.37,
+      819.29
+    ],
+    "text": "0112686686",
+    "fonts": [
+      "Cambria"
+    ],
+    "sizes": [
+      9.960000038146973,
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 1,
+    "bbox": [
+      89.3,
+      126.89,
+      374.02,
+      185.83
+    ],
+    "text": "Advisory for the low pressure area in the Southeast Bay of Bengal. Department of Meteorology Natural Hazards Early Warning Centre",
+    "fonts": [
+      "Cambria",
+      "Cambria,Bold"
+    ],
+    "sizes": [
+      9.960000038146973,
+      11.039999961853027,
+      15.0
+    ]
+  },
+  {
+    "page_number": 1,
+    "bbox": [
+      49.08,
+      225.24,
+      155.93,
+      251.95
+    ],
+    "text": "Issued at 18 December 2026",
+    "fonts": [
+      "Cambria",
+      "Cambria,Bold"
+    ],
+    "sizes": [
+      9.0,
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 1,
+    "bbox": [
+      80.9,
+      250.92,
+      124.25,
+      263.86
+    ],
+    "text": "05:30 pm",
+    "fonts": [
+      "Cambria"
+    ],
+    "sizes": [
+      9.960000038146973,
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 1,
+    "bbox": [
+      179.9,
+      225.24,
+      286.76,
+      251.95
+    ],
+    "text": "Valid From 18 December 2026",
+    "fonts": [
+      "Cambria",
+      "Cambria,Bold"
+    ],
+    "sizes": [
+      9.0,
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 1,
+    "bbox": [
+      211.73,
+      250.92,
+      255.08,
+      263.86
+    ],
+    "text": "05:30 pm",
+    "fonts": [
+      "Cambria"
+    ],
+    "sizes": [
+      9.960000038146973,
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 1,
+    "bbox": [
+      310.85,
+      225.24,
+      417.7,
+      251.95
+    ],
+    "text": "Valid Until 19 December 2026",
+    "fonts": [
+      "Cambria",
+      "Cambria,Bold"
+    ],
+    "sizes": [
+      9.0,
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 1,
+    "bbox": [
+      342.55,
+      250.92,
+      385.9,
+      263.86
+    ],
+    "text": "05:30 pm",
+    "fonts": [
+      "Cambria"
+    ],
+    "sizes": [
+      9.960000038146973,
+      11.039999961853027
+    ]
+  },
+  {
+    "page_number": 1,
+    "bbox": [
+      432.67,
+      225.24,
+      557.77,
+      251.95
+    ],
+    "text": "Bulletin No TCA/26/12/18/01-EN",
+    "fonts": [
+      "Cambria",
+      "Cambria,Bold"
+    ],
+    "sizes": [
+      9.0,
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 1,
+    "bbox": [
+      49.44,
+      251.88,
+      496.45,
+      283.13
+    ],
+    "text": "PLEASE BE PREPARED!",
+    "fonts": [
+      "Cambria",
+      "Cambria,Bold"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.960000038146973
+    ]
+  },
+  {
+    "page_number": 1,
+    "bbox": [
+      36.0,
+      304.12,
+      559.34,
+      331.2
+    ],
+    "text": "The low-level atmospheric disturbance located to the southeast of Sri Lanka has now developed into a low-pressure area. The system is currently centred approximately 600 km to the southeast of Hambantota.",
+    "fonts": [
+      "Times New Roman"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 1,
+    "bbox": [
+      36.0,
+      345.76,
+      562.36,
+      372.72
+    ],
+    "text": "Due to the influence of this system, strong winds and rough seas can be expected over the southern deep sea of Sri Lanka and adjoining southeast Bay of Bengal.",
+    "fonts": [
+      "Times New Roman"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 1,
+    "bbox": [
+      49.56,
+      621.76,
+      522.7,
+      647.71
+    ],
+    "text": "Based on today\u2019s (18) data, Probability of cyclogenesis (formation of depression) during next 168 hrs.",
+    "fonts": [
+      "Times New Roman"
+    ],
+    "sizes": [
+      11.520000457763672
+    ]
+  },
+  {
+    "page_number": 1,
+    "bbox": [
+      69.14,
+      648.58,
+      101.54,
+      676.68
+    ],
+    "text": "24 hours",
+    "fonts": [
+      "Cambria"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 1,
+    "bbox": [
+      138.38,
+      648.58,
+      173.42,
+      676.68
+    ],
+    "text": "24-48 hours",
+    "fonts": [
+      "Cambria"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 1,
+    "bbox": [
+      201.41,
+      648.58,
+      236.45,
+      676.68
+    ],
+    "text": "48-72 hours",
+    "fonts": [
+      "Cambria"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 1,
+    "bbox": [
+      264.41,
+      648.58,
+      299.45,
+      676.68
+    ],
+    "text": "72-96 hours",
+    "fonts": [
+      "Cambria"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 1,
+    "bbox": [
+      331.87,
+      648.58,
+      371.58,
+      676.68
+    ],
+    "text": "96-120 hours",
+    "fonts": [
+      "Cambria"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 1,
+    "bbox": [
+      399.43,
+      648.58,
+      445.75,
+      676.68
+    ],
+    "text": "120-144 hours",
+    "fonts": [
+      "Cambria"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 1,
+    "bbox": [
+      82.34,
+      648.58,
+      517.78,
+      691.2
+    ],
+    "text": "144-168 hours NIL NIL NIL NIL NIL NIL NIL",
+    "fonts": [
+      "Cambria"
+    ],
+    "sizes": [
+      11.039999961853027,
+      12.0
+    ]
+  },
+  {
+    "page_number": 1,
+    "bbox": [
+      49.56,
+      710.99,
+      562.29,
+      738.07
+    ],
+    "text": "The naval and fishing communities, are requested to be attentive to the future forecasts and bulletins issued by the Department of Meteorology in this regard.",
+    "fonts": [
+      "Times New Roman,Bold"
+    ],
+    "sizes": [
+      12.0
+    ]
+  },
+  {
+    "page_number": 1,
+    "bbox": [
+      49.56,
+      744.31,
+      356.95,
+      763.39
+    ],
+    "text": "Next bulletin will be issued at 5.30 p.m. on 19 December 2026.",
+    "fonts": [
+      "Times New Roman",
+      "Times New Roman,Bold"
+    ],
+    "sizes": [
+      5.039999961853027,
+      12.0
+    ]
+  }
+]
