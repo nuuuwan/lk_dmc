@@ -2,15 +2,15 @@
   "doc_class_label": "lk_dmc_weather_forecasts",
   "doc_class_emoji": "\u2614\ufe0f",
   "doc_class_description": "Weather Forecasts for various places in Sri Lanka.",
-  "time_updated": "2026-12-18 14:17:18",
-  "n_docs": 6696,
-  "n_docs_with_pdfs": 6695,
-  "n_docs_with_text": 6695,
+  "time_updated": "2026-12-18 16:17:12",
+  "n_docs": 6699,
+  "n_docs_with_pdfs": 6698,
+  "n_docs_with_text": 6698,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 5,
   "date_str_min": "2023-03-26",
   "date_str_max": "2026-12-18",
-  "dataset_size": 8310278577,
+  "dataset_size": 8312708633,
   "url_source_list": [
     "https://www.dmc.gov.lk"
   ],
@@ -21,14 +21,14 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_dmc_weather_forecasts",
-    "doc_id": "2026-12-18-07-00-weather-forecast--0ef85da7",
-    "num": "07-00-weather-forecast-for-multiday-boats-for-the-sea-areas",
+    "doc_id": "2026-12-18-15-00-fishermen-bulleti-20c6df84",
+    "num": "15-00-fishermen-bulletin-for-strong-winds-and-rough-seas",
     "date_str": "2026-12-18",
-    "description": "Weather forecast for multi-day boats For the sea areas",
+    "description": "Fishermen bulletin for strong winds and rough seas",
     "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
     "lang": "en",
-    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Weather_forecast_for_multi-day_boats_For_the_sea_areas_at_0700hrs_on_18__1797559066.pdf",
-    "time_str": "07:00",
-    "ut": 1797557400.0
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Fishermen_bulletin_for_strong_winds_and_rough_seas_at_1500hrs_on_18__1797588331.pdf",
+    "time_str": "15:00",
+    "ut": 1797586200.0
   }
 }
