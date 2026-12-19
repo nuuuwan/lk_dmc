@@ -1,12 +1,12 @@
 # ☔️#SriLanka 🇱🇰 Dmc Weather Forecasts `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--19_14:17:31-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--19_16:17:05-green)
 
 [https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts)
 
 Weather Forecasts for various places in Sri Lanka.
 
-- [**6,705** documents](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts) (**8.3 GB**), from **2023-03-26** to **2026-12-19**, scraped from [https://www.dmc.gov.lk](https://www.dmc.gov.lk)
+- [**6,706** documents](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts) (**8.3 GB**), from **2023-03-26** to **2026-12-19**, scraped from [https://www.dmc.gov.lk](https://www.dmc.gov.lk)
 
 - In **JSON**, **PDF** (100%), **TXT** (100%), **Tables** (0%) & **🤗 Hugging Face** (100%)
 
@@ -19,15 +19,15 @@ Weather Forecasts for various places in Sri Lanka.
 ```json
 {
     "doc_type": "lk_dmc_weather_forecasts",
-    "doc_id": "2026-12-19-10-30-advisory-for-heavy-rain",
-    "num": "10-30-advisory-for-heavy-rain",
+    "doc_id": "2026-12-19-14-00-weather-forecast",
+    "num": "14-00-weather-forecast",
     "date_str": "2026-12-19",
-    "description": "Advisory for Heavy rain",
+    "description": "Weather Forecast",
     "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
     "lang": "en",
-    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Advisory_for_Heavy_rain_issued_at_10__1797658811.pdf",
-    "time_str": "10:30",
-    "ut": 1797656400.0
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Weather_Report_at_1400_hrs_on_2026__1797672540.pdf",
+    "time_str": "14:00",
+    "ut": 1797669000.0
 }
 ```
 
@@ -42,6 +42,7 @@ Weather Forecasts for various places in Sri Lanka.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-19 | `14-00-weather-forecast` | Weather Forecast | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-19-14-00-weather-forecast)
 - 2026-12-19 | `10-30-advisory-for-heavy-rain` | Advisory for Heavy rain | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-19-10-30-advisory-for-heavy-rain)
 - 2026-12-19 | `07-00-weather-forecast-for-multiday-boats-for-the-sea-areas` | Weather forecast for multi-day boats For the sea areas | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-19-07-00-weather-forecast--0ef85da7)
 - 2026-12-19 | `06-00-weather-report-at-0600hrs` | Weather Report at 0600hrs | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-19-06-00-weather-report-at-0600hrs)
@@ -61,7 +62,6 @@ Weather Forecasts for various places in Sri Lanka.
 - 2026-12-16 | `14-00-weather-forecast` | Weather Forecast | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-16-14-00-weather-forecast)
 - 2026-12-16 | `11-30-advisory-for-thunderstorms-report` | Advisory for Thunderstorms Report | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-16-11-30-advisory-for-thun-e3d4e3e2)
 - 2026-12-16 | `05-30-weather-forecast` | Weather Forecast | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-16-05-30-weather-forecast)
-- 2026-12-15 | `16-00-weather-forecast-tamil-language` | Weather Forecast (Tamil Language) | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-15-16-00-weather-forecast--2c3f4dc6)
 
 ---
 

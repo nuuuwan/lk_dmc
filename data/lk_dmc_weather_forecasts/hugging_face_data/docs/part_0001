@@ -80458,5 +80458,17 @@
     "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Advisory_for_Heavy_rain_issued_at_10__1797658811.pdf",
     "time_str": "10:30",
     "ut": 1797656400.0
+  },
+  {
+    "doc_type": "lk_dmc_weather_forecasts",
+    "doc_id": "2026-12-19-14-00-weather-forecast",
+    "num": "14-00-weather-forecast",
+    "date_str": "2026-12-19",
+    "description": "Weather Forecast",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Weather_Report_at_1400_hrs_on_2026__1797672540.pdf",
+    "time_str": "14:00",
+    "ut": 1797669000.0
   }
 ]
