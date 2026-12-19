@@ -2,7 +2,7 @@
   "doc_class_label": "lk_dmc_river_water_level_and_flood_warnings",
   "doc_class_emoji": "\ud83d\udca7",
   "doc_class_description": "River Water Level and Flood Warnings for various places in Sri Lanka.",
-  "time_updated": "2026-12-19 22:07:32",
+  "time_updated": "2026-12-20 00:07:22",
   "n_docs": 1305,
   "n_docs_with_pdfs": 1305,
   "n_docs_with_text": 1305,
@@ -10,7 +10,7 @@
   "n_docs_with_tabular": 0,
   "date_str_min": "2025-06-10",
   "date_str_max": "2026-12-19",
-  "dataset_size": 490312455,
+  "dataset_size": 490312417,
   "url_source_list": [
     "https://www.dmc.gov.lk"
   ],
