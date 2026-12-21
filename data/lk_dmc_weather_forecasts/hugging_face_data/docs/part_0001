@@ -80626,5 +80626,29 @@
     "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Warning_for_the_Low_pressure_area_in_the_South-west_Bay_of_Bengal_@_11__1797839915.pdf",
     "time_str": "12:40",
     "ut": 1797837000.0
+  },
+  {
+    "doc_type": "lk_dmc_weather_forecasts",
+    "doc_id": "2026-12-21-14-00-weather-forecast",
+    "num": "14-00-weather-forecast",
+    "date_str": "2026-12-21",
+    "description": "Weather Forecast",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Weather_Report_at_1400_hrs_on_2026__1797843155.pdf",
+    "time_str": "14:00",
+    "ut": 1797841800.0
+  },
+  {
+    "doc_type": "lk_dmc_weather_forecasts",
+    "doc_id": "2026-12-21-14-00-weather-forecast--eb2ff5a1",
+    "num": "14-00-weather-forecast-tamil-language",
+    "date_str": "2026-12-21",
+    "description": "Weather Forecast (Tamil Language)",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Weather_Report_at_1400_hrs_on_2026__1797844625.pdf",
+    "time_str": "14:00",
+    "ut": 1797841800.0
   }
 ]
