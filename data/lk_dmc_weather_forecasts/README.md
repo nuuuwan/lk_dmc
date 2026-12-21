@@ -1,12 +1,12 @@
 # ☔️#SriLanka 🇱🇰 Dmc Weather Forecasts `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--21_10:17:56-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--21_12:29:48-green)
 
 [https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts)
 
 Weather Forecasts for various places in Sri Lanka.
 
-- [**6,717** documents](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts) (**8.3 GB**), from **2023-03-26** to **2026-12-21**, scraped from [https://www.dmc.gov.lk](https://www.dmc.gov.lk)
+- [**6,718** documents](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts) (**8.3 GB**), from **2023-03-26** to **2026-12-21**, scraped from [https://www.dmc.gov.lk](https://www.dmc.gov.lk)
 
 - In **JSON**, **PDF** (100%), **TXT** (100%), **Tables** (0%) & **🤗 Hugging Face** (100%)
 
@@ -19,15 +19,15 @@ Weather Forecasts for various places in Sri Lanka.
 ```json
 {
     "doc_type": "lk_dmc_weather_forecasts",
-    "doc_id": "2026-12-21-06-00-weather-report-at-0600hrs",
-    "num": "06-00-weather-report-at-0600hrs",
+    "doc_id": "2026-12-21-11-45-advisory-for-the--73cbeec6",
+    "num": "11-45-advisory-for-the-low-pressure-area-in-the-southwest-bay-of-bengal",
     "date_str": "2026-12-21",
-    "description": "Weather report at 0600hrs",
+    "description": "Advisory for the low pressure area in the Southwest Bay of Bengal",
     "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
     "lang": "en",
-    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Weather_report_at_0530hrs__1797815373.pdf",
-    "time_str": "06:00",
-    "ut": 1797813000.0
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Warning_for_the_Low_pressure_area_in_the_South-west_Bay_of_Bengal_@_11__1797835058.pdf",
+    "time_str": "11:45",
+    "ut": 1797833700.0
 }
 ```
 
@@ -42,6 +42,7 @@ Weather Forecasts for various places in Sri Lanka.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-21 | `11-45-advisory-for-the-low-pressure-area-in-the-southwest-bay-of-bengal` | Advisory for the low pressure area in the Southwest Bay of Bengal | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-21-11-45-advisory-for-the--73cbeec6)
 - 2026-12-21 | `06-00-weather-report-at-0600hrs` | Weather report at 0600hrs | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-21-06-00-weather-report-at-0600hrs)
 - 2026-12-20 | `16-00-weather-forecast` | Weather Forecast | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-20-16-00-weather-forecast)
 - 2026-12-20 | `14-00-weather-forecast` | Weather Forecast | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-20-14-00-weather-forecast)
@@ -61,7 +62,6 @@ Weather Forecasts for various places in Sri Lanka.
 - 2026-12-18 | `18-30-advisory-for-the-low-pressure-area-in-the-southeast-bay-of-bengal` | Advisory for the low pressure area in the Southeast Bay of Bengal | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-18-18-30-advisory-for-the--a4748ee0)
 - 2026-12-18 | `16-00-weather-report` | Weather Report | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-18-16-00-weather-report)
 - 2026-12-18 | `15-00-fishermen-bulletin-for-strong-winds-and-rough-seas` | Fishermen bulletin for strong winds and rough seas | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-18-15-00-fishermen-bulleti-20c6df84)
-- 2026-12-18 | `14-00-weather-forecast-tamil-language` | Weather Forecast (Tamil Language) | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-18-14-00-weather-forecast--eb2ff5a1)
 
 ---
 
