@@ -2,15 +2,15 @@
   "doc_class_label": "lk_dmc_weather_forecasts",
   "doc_class_emoji": "\u2614\ufe0f",
   "doc_class_description": "Weather Forecasts for various places in Sri Lanka.",
-  "time_updated": "2026-12-22 12:23:35",
-  "n_docs": 6725,
-  "n_docs_with_pdfs": 6724,
-  "n_docs_with_text": 6724,
+  "time_updated": "2026-12-22 14:17:24",
+  "n_docs": 6726,
+  "n_docs_with_pdfs": 6725,
+  "n_docs_with_text": 6725,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 5,
   "date_str_min": "2023-03-26",
   "date_str_max": "2026-12-22",
-  "dataset_size": 8358211745,
+  "dataset_size": 8359181671,
   "url_source_list": [
     "https://www.dmc.gov.lk"
   ],
@@ -21,14 +21,14 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_dmc_weather_forecasts",
-    "doc_id": "2026-12-22-07-00-weather-forecast--bfbc3c2a",
-    "num": "07-00-weather-forecast-tamil-language",
+    "doc_id": "2026-12-22-11-00-advisory-for-the--1750afdb",
+    "num": "11-00-advisory-for-the-lowpressure-area-in-the-southwest-bay-of-bengal",
     "date_str": "2026-12-22",
-    "description": "Weather Forecast (Tamil Language)",
+    "description": "Advisory for the low-pressure area in the Southwest Bay of Bengal",
     "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
     "lang": "en",
-    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Weather_Report_at_0530_hrs_on_2026__1797905967.pdf",
-    "time_str": "07:00",
-    "ut": 1797903000.0
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Advisory_for_the_Low_pressure_area_in_the_South-west_Bay_of_Bengal_@_11__1797922091.pdf",
+    "time_str": "11:00",
+    "ut": 1797917400.0
   }
 }
