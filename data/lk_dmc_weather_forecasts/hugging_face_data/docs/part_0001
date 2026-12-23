@@ -80806,5 +80806,29 @@
     "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Weather_Report_at_0530hrs__1797986534.pdf",
     "time_str": "05:30",
     "ut": 1797984000.0
+  },
+  {
+    "doc_type": "lk_dmc_weather_forecasts",
+    "doc_id": "2026-12-23-11-00-advisory-for-the--15e86d3a",
+    "num": "11-00-advisory-for-the-low-pressure-area--amber",
+    "date_str": "2026-12-23",
+    "description": "Advisory for the Low pressure area - AMBER",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Advisory_for_the_Low_pressure_area_at_11__1798004249.pdf",
+    "time_str": "11:00",
+    "ut": 1798003800.0
+  },
+  {
+    "doc_type": "lk_dmc_weather_forecasts",
+    "doc_id": "2026-12-23-11-00-advisory-for-the--e15a3c9b",
+    "num": "11-00-advisory-for-the-low-pressure-area-ambertamil-language",
+    "date_str": "2026-12-23",
+    "description": "Advisory for the Low pressure area AMBER.(Tamil Language)",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Advisory_for_the_Low_pressure_area_at_11__1798006290.pdf",
+    "time_str": "11:00",
+    "ut": 1798003800.0
   }
 ]
