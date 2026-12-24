@@ -2,15 +2,15 @@
   "doc_class_label": "lk_dmc_weather_forecasts",
   "doc_class_emoji": "\u2614\ufe0f",
   "doc_class_description": "Weather Forecasts for various places in Sri Lanka.",
-  "time_updated": "2026-12-24 12:24:38",
-  "n_docs": 6744,
-  "n_docs_with_pdfs": 6743,
-  "n_docs_with_text": 6743,
+  "time_updated": "2026-12-24 14:18:12",
+  "n_docs": 6745,
+  "n_docs_with_pdfs": 6744,
+  "n_docs_with_text": 6744,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 5,
   "date_str_min": "2023-03-26",
   "date_str_max": "2026-12-24",
-  "dataset_size": 8382614330,
+  "dataset_size": 8383292743,
   "url_source_list": [
     "https://www.dmc.gov.lk"
   ],
@@ -21,14 +21,14 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_dmc_weather_forecasts",
-    "doc_id": "2026-12-24-11-00-advisory-for-the--b54ade33",
-    "num": "11-00-advisory-for-the-low-pressure-area-tamil-language",
+    "doc_id": "2026-12-24-12-00-advisory-for-thun-9f91fa69",
+    "num": "12-00-advisory-for-thunderstorms",
     "date_str": "2026-12-24",
-    "description": "Advisory for the Low pressure area (Tamil Language)",
+    "description": "Advisory for Thunderstorms",
     "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
     "lang": "en",
-    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Advisory_for_the_Low_pressure_area_at_1100hrs_on_24__1798093465.pdf",
-    "time_str": "11:00",
-    "ut": 1798090200.0
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Advisory_for_Thunderstorms_1200hrs_on_24__1798096454.pdf",
+    "time_str": "12:00",
+    "ut": 1798093800.0
   }
 }

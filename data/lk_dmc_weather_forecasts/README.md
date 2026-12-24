@@ -1,12 +1,12 @@
 # ☔️#SriLanka 🇱🇰 Dmc Weather Forecasts `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--24_12:24:42-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--24_14:18:14-green)
 
 [https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts)
 
 Weather Forecasts for various places in Sri Lanka.
 
-- [**6,744** documents](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts) (**8.4 GB**), from **2023-03-26** to **2026-12-24**, scraped from [https://www.dmc.gov.lk](https://www.dmc.gov.lk)
+- [**6,745** documents](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts) (**8.4 GB**), from **2023-03-26** to **2026-12-24**, scraped from [https://www.dmc.gov.lk](https://www.dmc.gov.lk)
 
 - In **JSON**, **PDF** (100%), **TXT** (100%), **Tables** (0%) & **🤗 Hugging Face** (100%)
 
@@ -19,15 +19,15 @@ Weather Forecasts for various places in Sri Lanka.
 ```json
 {
     "doc_type": "lk_dmc_weather_forecasts",
-    "doc_id": "2026-12-24-11-00-advisory-for-the--b54ade33",
-    "num": "11-00-advisory-for-the-low-pressure-area-tamil-language",
+    "doc_id": "2026-12-24-12-00-advisory-for-thun-9f91fa69",
+    "num": "12-00-advisory-for-thunderstorms",
     "date_str": "2026-12-24",
-    "description": "Advisory for the Low pressure area (Tamil Language)",
+    "description": "Advisory for Thunderstorms",
     "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
     "lang": "en",
-    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Advisory_for_the_Low_pressure_area_at_1100hrs_on_24__1798093465.pdf",
-    "time_str": "11:00",
-    "ut": 1798090200.0
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Advisory_for_Thunderstorms_1200hrs_on_24__1798096454.pdf",
+    "time_str": "12:00",
+    "ut": 1798093800.0
 }
 ```
 
@@ -42,6 +42,7 @@ Weather Forecasts for various places in Sri Lanka.
 
 ## 🆕 20 Latest documents
 
+- 2026-12-24 | `12-00-advisory-for-thunderstorms` | Advisory for Thunderstorms | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-24-12-00-advisory-for-thun-9f91fa69)
 - 2026-12-24 | `11-00-advisory-for-the-low-pressure-area-tamil-language` | Advisory for the Low pressure area (Tamil Language) | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-24-11-00-advisory-for-the--b54ade33)
 - 2026-12-24 | `07-30-weather-forecast-tamil-language` | Weather Forecast (Tamil Language) | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-24-07-30-weather-forecast--c16383a4)
 - 2026-12-24 | `07-00-weather-forecast-for-sea-areas` | Weather forecast for Sea areas | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-24-07-00-weather-forecast--b6cd2b2c)
@@ -61,7 +62,6 @@ Weather Forecasts for various places in Sri Lanka.
 - 2026-12-22 | `14-00-weather-forecast` | Weather Forecast | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-22-14-00-weather-forecast)
 - 2026-12-22 | `14-00-advisory-for-the-lowpressure-area-in-the-southwest-bay-of-bengal-tamil-language` | Advisory for the low-pressure area in the Southwest Bay of Bengal (Tamil Language) | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-22-14-00-advisory-for-the--1824a9a8)
 - 2026-12-22 | `11-00-advisory-for-the-lowpressure-area-in-the-southwest-bay-of-bengal` | Advisory for the low-pressure area in the Southwest Bay of Bengal | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-22-11-00-advisory-for-the--1750afdb)
-- 2026-12-22 | `07-00-weather-forecast-tamil-language` | Weather Forecast (Tamil Language) | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_weather_forecasts/data/lk_dmc_weather_forecasts/2020s/2026/2026-12-22-07-00-weather-forecast--bfbc3c2a)
 
 ---
 
