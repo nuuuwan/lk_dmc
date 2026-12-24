@@ -54862,5 +54862,41 @@
     "md5": "a5391230a1916f9e667399408178d60b",
     "chunk_size_bytes": 306,
     "chunk_text": "NotationTr :-Traced RainfallRB :-River BasinMET :- Department of MeteorologyID :-Irrigation DepartmentCEB :- Ceylon Electricity BoardRes :-ReservoirNA :-Not Available\n\nPrepared by : H.P.S.W.Gunawardhana (H.A)\n\nChecked by :W.A.S.Saumya (H.D.S (Act))\n\nDaily Rainfall\n\nUnits in mm\n\nMax. Rainfall (ID)\n\nColombo"
+  },
+  {
+    "doc_type": "lk_dmc_river_water_level_and_flood_warnings",
+    "doc_id": "2026-12-25-00-30-water-level",
+    "num": "00-30-water-level",
+    "date_str": "2026-12-25",
+    "description": "water level",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=277&report_type_id=6&lang=en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Water_level_&_Rainfall_2026__1798140075.pdf",
+    "time_str": "00:30",
+    "ut": 1798138800.0,
+    "chunk_id": "2026-12-25-00-30-water-level-0000",
+    "chunk_index": 0,
+    "language": "en",
+    "md5": "677f8cc4b3ffbe44865f91ecad7a6097",
+    "chunk_size_bytes": 2045,
+    "chunk_text": "==== BLOCKS ====\n\n0\n\nDATE :25-Dec-2026TIME :12:30 AM\n\nStationUnitAlert Level\n\nMinor\n\nFlood Level\n\nMajor\n\nFlood Level\n\nKelani GangaNagalagam Streetft4.005.007.000.801.10Normal-\n\nKelani GangaHanwellam6.507.509.500.790.80Normal0.0\n\nKelani GangaGlencoursem15.0015.5019.009.189.19Normal0.0\n\nKelani GangaKithulgalam3.004.006.001.581.59Normal1.1\n\nGurugoda OyaHolombuwam3.004.006.000.500.50Normal0.6\n\nSeethawaka GangaDeraniyagalam4.805.807.000.500.46Normal3.3\n\nKehelgamu OyaNorwoodm1.503.004.500.680.68Normal0.0\n\nKalu GangaPutupaulam3.004.005.000.240.40Normal0.4\n\nKalu GangaEllagawam10.0010.7012.204.594.58Normal0.0\n\nKalu GangaRathnapuram5.207.509.501.211.26Normal0.3\n\nMaguru GangaMaguram4.006.007.502.112.16Normal9.6\n\nKuda GangaKalawellawa (Millakanda)m5.006.508.002.382.36Normal0.5\n\nGin GangaBaddegamam3.504.005.001.982.05Normal35.2\n\nGin GangaThawalamam4.006.007.501.781.80Normal14.9\n\nNilwala GangaThalgahagodam1.401.702.800.730.70Normal0.0\n\nNilwala GangaPanadugamam5.006.007.503.653.68Normal4.1\n\nNilwala GangaPitabeddaram4.005.006.501.161.16Normal3.0\n\nUrubokka GangaUrawam2.504.006.001.081.10Normal9.6\n\nWalawe Ganga\n\n(RB 18) Walawe GangaMoraketiyam3.005.007.001.721.72Normal0.0\n\nKirindi OyaThanamalwilam4.005.005.501.291.29Normal0.0\n\nKirindi OyaWellawayam4.405.405.901.311.30Normal0.0\n\nKuda OyaKuda Oyam6.908.408.801.401.40Normal0.0\n\nMenik Ganga\n\n(RB 26)Menik GangaKatharagamam4.004.606.500.240.25Normal3.8\n\nKumbukkan Oya\n\n(RB 31)Kumbukkan Oya Nakkalam5.006.007.501.251.25Normal8.6\n\nHeda Oya\n\n(RB 36)Heda Oya Siyambalanduwam4.506.007.000.830.92Normal22.8\n\nMaduru Oya\n\n(RB 54)Maduru Oya Padiyathalawam4.004.506.001.401.42Normal21.1\n\nMahaweli GangaManampitiya m3.004.306.002.942.93Normal6.1\n\nMahaweli GangaWeraganthotam5.006.008.00-- 46.9\n\nMahaweli GangaPeradeniyam5.007.009.002.082.06Normal4.2\n\nMahaweli GangaNawalapitiyam3.505.006.001.011.01Normal3.7\n\nBadulu OyaThaldenam3.004.005.000.720.72Normal12.1\n\nYan Oya\n\n(RB 67)Yan OyaHorowpothanam6.007.5010.502.222.21Normal0.0\n\nMaa Oya (RB 69) Mukunu OyaYaka Wewam4.005.006.000.560.56Normal0.0\n\nMalwathu Oya"
+  },
+  {
+    "doc_type": "lk_dmc_river_water_level_and_flood_warnings",
+    "doc_id": "2026-12-25-00-30-water-level",
+    "num": "00-30-water-level",
+    "date_str": "2026-12-25",
+    "description": "water level",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=277&report_type_id=6&lang=en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Water_level_&_Rainfall_2026__1798140075.pdf",
+    "time_str": "00:30",
+    "ut": 1798138800.0,
+    "chunk_id": "2026-12-25-00-30-water-level-0001",
+    "chunk_index": 1,
+    "language": "en",
+    "md5": "4e5f4e63b207f790083a94d8aad3a4ca",
+    "chunk_size_bytes": 1107,
+    "chunk_text": "Mahaweli GangaNawalapitiyam3.505.006.001.011.01Normal3.7\n\nBadulu OyaThaldenam3.004.005.000.720.72Normal12.1\n\nYan Oya\n\n(RB 67)Yan OyaHorowpothanam6.007.5010.502.222.21Normal0.0\n\nMaa Oya (RB 69) Mukunu OyaYaka Wewam4.005.006.000.560.56Normal0.0\n\nMalwathu Oya\n\nMee Oya\n\n(RB 95)Mee OyaGalgamuwam4.845.948.00-- 2.6\n\nDeduru Oya\n\n(RB 99)Deduru OyaMoragaswewam4.756.007.000.740.86Normal8.1\n\nMaha OyaBadalgamam5.006.209.602.372.38Normal0.2\n\nMaha OyaGiriullam5.506.507.501.261.27Normal3.9\n\nAttanagalu Oya\n\n(RB 103)Attanagalu OyaDunamalem3.304.405.500.900.90Normal0.5\n\nPrepared by : P.A.G.Gayampath (H.A.)\n\nChecked by :Aravinda Gunasekara (Snr. H.A.)\n\nEng.L.S. Sooriyabandara`Director (Hydrology and Disaster Management)\n\nGauging Station\n\nIslandwide Water Level & Rainfall Situation in Major Rivers\n\n15 Hr RF\n\nin mm at\n\n12.00 Midnight\n\nMaha Oya\n\n(RB 102)\n\nKirindi Oya\n\n(RB 22)\n\nKelani Ganga\n\n(RB 01)\n\nGin Ganga\n\n(RB 09)\n\nKalu Ganga\n\n(RB 03)\n\nMahaweli Ganga\n\n(RB 60)\n\nRemarks\n\nWater\n\nLevel Rising or\n\nFalling\n\nRiver Basin\n\nWater Level at 11:00 pm\n\nWater Level at\n\n12:00 Midnight\n\nNilwala Ganga\n\n(RB 12)\n\nTributory/River"
   }
 ]
