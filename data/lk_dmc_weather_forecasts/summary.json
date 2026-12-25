@@ -2,15 +2,15 @@
   "doc_class_label": "lk_dmc_weather_forecasts",
   "doc_class_emoji": "\u2614\ufe0f",
   "doc_class_description": "Weather Forecasts for various places in Sri Lanka.",
-  "time_updated": "2026-12-25 14:17:15",
-  "n_docs": 6751,
-  "n_docs_with_pdfs": 6750,
-  "n_docs_with_text": 6750,
+  "time_updated": "2026-12-25 16:17:34",
+  "n_docs": 6752,
+  "n_docs_with_pdfs": 6751,
+  "n_docs_with_text": 6751,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 5,
   "date_str_min": "2023-03-26",
   "date_str_max": "2026-12-25",
-  "dataset_size": 8390559600,
+  "dataset_size": 8391981968,
   "url_source_list": [
     "https://www.dmc.gov.lk"
   ],
@@ -21,14 +21,14 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_dmc_weather_forecasts",
-    "doc_id": "2026-12-25-12-30-heavy-rain",
-    "num": "12-30-heavy-rain",
+    "doc_id": "2026-12-25-14-00-weather-forecast",
+    "num": "14-00-weather-forecast",
     "date_str": "2026-12-25",
-    "description": "Heavy Rain",
+    "description": "Weather Forecast",
     "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
     "lang": "en",
-    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Heavy_Rain_at_1230hrs_on_25__1798182646.pdf",
-    "time_str": "12:30",
-    "ut": 1798182000.0
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Weather_Report_at_1400_hrs_on_2026__1798190231.pdf",
+    "time_str": "14:00",
+    "ut": 1798187400.0
   }
 }
