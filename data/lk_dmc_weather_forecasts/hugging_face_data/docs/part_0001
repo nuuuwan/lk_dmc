@@ -80998,5 +80998,17 @@
     "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Advisory_for_Thunderstorms_1200hrs_on_25__1798180877.pdf",
     "time_str": "12:00",
     "ut": 1798180200.0
+  },
+  {
+    "doc_type": "lk_dmc_weather_forecasts",
+    "doc_id": "2026-12-25-12-30-heavy-rain",
+    "num": "12-30-heavy-rain",
+    "date_str": "2026-12-25",
+    "description": "Heavy Rain",
+    "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
+    "lang": "en",
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Heavy_Rain_at_1230hrs_on_25__1798182646.pdf",
+    "time_str": "12:30",
+    "ut": 1798182000.0
   }
 ]
