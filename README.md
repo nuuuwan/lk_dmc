@@ -1,6 +1,6 @@
 # 🇱🇰 #SriLanka `Datasets`
 
-**3** datasets, with **12,851** documents (**12.1 GB**).
+**4** datasets, with **13,635** documents (**12.7 GB**).
 
 ## 001 🌦️ Dmc Situation Reports
 
@@ -40,13 +40,13 @@ Weather Forecasts for various places in Sri Lanka.
 
 ## 003 💧 Dmc River Water Level And Flood Warnings
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--25_22:07:02-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--26_00:09:23-green)
 
 [https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_river_water_level_and_flood_warnings/data/lk_dmc_river_water_level_and_flood_warnings](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_river_water_level_and_flood_warnings/data/lk_dmc_river_water_level_and_flood_warnings)
 
 River Water Level and Flood Warnings for various places in Sri Lanka.
 
-- [**1,327** documents](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_river_water_level_and_flood_warnings/data/lk_dmc_river_water_level_and_flood_warnings) (**497.1 MB**), from **2025-06-10** to **2026-12-25**, scraped from [https://www.dmc.gov.lk](https://www.dmc.gov.lk)
+- [**1,328** documents](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_river_water_level_and_flood_warnings/data/lk_dmc_river_water_level_and_flood_warnings) (**497.7 MB**), from **2025-06-10** to **2026-12-25**, scraped from [https://www.dmc.gov.lk](https://www.dmc.gov.lk)
 
 - In **JSON**, **PDF**, **TXT** & **🤗 Hugging Face**
 
@@ -55,6 +55,24 @@ River Water Level and Flood Warnings for various places in Sri Lanka.
 - 🎓 Cite as **[arXiv:2510.04124](https://arxiv.org/abs/2510.04124) [cs.CL]**
 
 ![Chart](https://raw.githubusercontent.com/nuuuwan/lk_dmc/refs/heads/data_lk_dmc_river_water_level_and_flood_warnings/data/lk_dmc_river_water_level_and_flood_warnings/docs_by_month_and_lang.png)
+
+## 004 🗻 Dmc Landslide Warnings
+
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--26_00:06:13-green)
+
+[https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_landslide_warnings/data/lk_dmc_landslide_warnings](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_landslide_warnings/data/lk_dmc_landslide_warnings)
+
+Landslide Warnings including early warnings, locations of potential risk, areas and places which need special attention, and automated landslide early warning map.
+
+- [**783** documents](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_landslide_warnings/data/lk_dmc_landslide_warnings) (**584.2 MB**), from **2019-09-26** to **2026-12-25**, scraped from [https://www.dmc.gov.lk](https://www.dmc.gov.lk)
+
+- In **JSON**, **PDF**, **TXT**, **Tables** (1%) & **🤗 Hugging Face**
+
+- In **English**
+
+- 🎓 Cite as **[arXiv:2510.04124](https://arxiv.org/abs/2510.04124) [cs.CL]**
+
+![Chart](https://raw.githubusercontent.com/nuuuwan/lk_dmc/refs/heads/data_lk_dmc_landslide_warnings/data/lk_dmc_landslide_warnings/docs_by_year_and_lang.png)
 
 ---
 
