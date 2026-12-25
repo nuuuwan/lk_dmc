@@ -1,12 +1,12 @@
 # 🗻#SriLanka 🇱🇰 Dmc Landslide Warnings `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--25_12:12:49-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--25_14:06:36-green)
 
 [https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_landslide_warnings/data/lk_dmc_landslide_warnings](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_landslide_warnings/data/lk_dmc_landslide_warnings)
 
 Landslide Warnings including early warnings, locations of potential risk, areas and places which need special attention, and automated landslide early warning map.
 
-- [**782** documents](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_landslide_warnings/data/lk_dmc_landslide_warnings) (**583.5 MB**), from **2019-09-26** to **2026-12-15**, scraped from [https://www.dmc.gov.lk](https://www.dmc.gov.lk)
+- [**783** documents](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_landslide_warnings/data/lk_dmc_landslide_warnings) (**584.0 MB**), from **2019-09-26** to **2026-12-25**, scraped from [https://www.dmc.gov.lk](https://www.dmc.gov.lk)
 
 - In **JSON**, **PDF**, **TXT**, **Tables** (1%) & **🤗 Hugging Face**
 
@@ -19,15 +19,15 @@ Landslide Warnings including early warnings, locations of potential risk, areas 
 ```json
 {
     "doc_type": "lk_dmc_landslide_warnings",
-    "doc_id": "2026-12-15-16-00-landslide-early-w-b9781d94",
-    "num": "16-00-landslide-early-warning-report",
-    "date_str": "2026-12-15",
-    "description": "Landslide early warning report",
+    "doc_id": "2026-12-25-12-00-landslide-warning",
+    "num": "12-00-landslide-warning",
+    "date_str": "2026-12-25",
+    "description": "Landslide Warning",
     "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=276&report_type_id=5&lang=en&limitstart=0",
     "lang": "en",
-    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Landslide_early_warning_report_at_1600hrs_on_2026__1797331531.pdf",
-    "time_str": "16:00",
-    "ut": 1797330600.0
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/LEWM_25-12-2026_12_00__1798184117.pdf",
+    "time_str": "12:00",
+    "ut": 1798180200.0
 }
 ```
 
@@ -42,6 +42,7 @@ Landslide Warnings including early warnings, locations of potential risk, areas 
 
 ## 🆕 20 Latest documents
 
+- 2026-12-25 | `12-00-landslide-warning` | Landslide Warning | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_landslide_warnings/data/lk_dmc_landslide_warnings/2020s/2026/2026-12-25-12-00-landslide-warning)
 - 2026-12-15 | `16-00-landslide-early-warning-report` | Landslide early warning report | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_landslide_warnings/data/lk_dmc_landslide_warnings/2020s/2026/2026-12-15-16-00-landslide-early-w-b9781d94)
 - 2026-12-14 | `16-00-landslide-early-warning-report` | Landslide early warning report | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_landslide_warnings/data/lk_dmc_landslide_warnings/2020s/2026/2026-12-14-16-00-landslide-early-w-b9781d94)
 - 2026-12-13 | `16-00-landslide-early-warning-report` | Landslide early warning report | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_landslide_warnings/data/lk_dmc_landslide_warnings/2020s/2026/2026-12-13-16-00-landslide-early-w-b9781d94)
@@ -61,7 +62,6 @@ Landslide Warnings including early warnings, locations of potential risk, areas 
 - 2026-11-27 | `21-00-landslide-early-warning` | Landslide Early Warning | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_landslide_warnings/data/lk_dmc_landslide_warnings/2020s/2026/2026-11-27-21-00-landslide-early-warning)
 - 2026-11-27 | `16-00-landslide-ew-report` | Landslide EW Report | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_landslide_warnings/data/lk_dmc_landslide_warnings/2020s/2026/2026-11-27-16-00-landslide-ew-report)
 - 2026-11-26 | `16-00-landslide-ew-report` | Landslide EW Report | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_landslide_warnings/data/lk_dmc_landslide_warnings/2020s/2026/2026-11-26-16-00-landslide-ew-report)
-- 2026-11-25 | `16-00-landslide-early-warning` | Landslide Early Warning | [data](https://github.com/nuuuwan/lk_dmc/tree/data_lk_dmc_landslide_warnings/data/lk_dmc_landslide_warnings/2020s/2026/2026-11-25-16-00-landslide-early-warning)
 
 ---
 
