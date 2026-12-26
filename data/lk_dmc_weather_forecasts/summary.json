@@ -2,15 +2,15 @@
   "doc_class_label": "lk_dmc_weather_forecasts",
   "doc_class_emoji": "\u2614\ufe0f",
   "doc_class_description": "Weather Forecasts for various places in Sri Lanka.",
-  "time_updated": "2026-12-26 12:23:15",
-  "n_docs": 6755,
-  "n_docs_with_pdfs": 6754,
-  "n_docs_with_text": 6754,
+  "time_updated": "2026-12-26 14:17:19",
+  "n_docs": 6756,
+  "n_docs_with_pdfs": 6755,
+  "n_docs_with_text": 6755,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 5,
   "date_str_min": "2023-03-26",
   "date_str_max": "2026-12-26",
-  "dataset_size": 8395912145,
+  "dataset_size": 8396296231,
   "url_source_list": [
     "https://www.dmc.gov.lk"
   ],
@@ -21,14 +21,14 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_dmc_weather_forecasts",
-    "doc_id": "2026-12-26-07-00-weather-forecast--bfbc3c2a",
-    "num": "07-00-weather-forecast-tamil-language",
+    "doc_id": "2026-12-26-12-30-weather-forecast",
+    "num": "12-30-weather-forecast",
     "date_str": "2026-12-26",
-    "description": "Weather Forecast (Tamil Language)",
+    "description": "Weather Forecast",
     "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
     "lang": "en",
-    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Weather_Report_at_0530_hrs_on_2026__1798248573.pdf",
-    "time_str": "07:00",
-    "ut": 1798248600.0
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Advisory_for_Thunderstorms_1230hrs_on_26__1798270182.pdf",
+    "time_str": "12:30",
+    "ut": 1798268400.0
   }
 }
