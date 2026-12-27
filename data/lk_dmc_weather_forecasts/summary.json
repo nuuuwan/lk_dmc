@@ -2,15 +2,15 @@
   "doc_class_label": "lk_dmc_weather_forecasts",
   "doc_class_emoji": "\u2614\ufe0f",
   "doc_class_description": "Weather Forecasts for various places in Sri Lanka.",
-  "time_updated": "2026-12-27 12:22:16",
-  "n_docs": 6760,
-  "n_docs_with_pdfs": 6759,
-  "n_docs_with_text": 6759,
+  "time_updated": "2026-12-27 14:17:24",
+  "n_docs": 6761,
+  "n_docs_with_pdfs": 6760,
+  "n_docs_with_text": 6760,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 5,
   "date_str_min": "2023-03-26",
   "date_str_max": "2026-12-27",
-  "dataset_size": 8402178858,
+  "dataset_size": 8402642975,
   "url_source_list": [
     "https://www.dmc.gov.lk"
   ],
@@ -21,14 +21,14 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_dmc_weather_forecasts",
-    "doc_id": "2026-12-27-05-30-weather-forecast",
-    "num": "05-30-weather-forecast",
+    "doc_id": "2026-12-27-12-33-advisory-for-thun-ecd18171",
+    "num": "12-33-advisory-for-thunderstorms",
     "date_str": "2026-12-27",
-    "description": "Weather Forecast",
+    "description": "Advisory for Thunderstorms",
     "url_metadata": "https://www.dmc.gov.lk/index.php?option=com_dmcreports&view=reports&Itemid=274&report_type_id=2&lang=si-ta-en&limitstart=0",
     "lang": "en",
-    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Weather_Report_at_0530_hrs_on_2026__1798331121.pdf",
-    "time_str": "05:30",
-    "ut": 1798329600.0
+    "url_pdf": "https://www.dmc.gov.lk/images/dmcreports/Thunderstorm_Advisory_report_at_1233hrs_on_27__1798357008.pdf",
+    "time_str": "12:33",
+    "ut": 1798354980.0
   }
 }
